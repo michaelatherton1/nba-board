@@ -295,18 +295,18 @@
   "401910059": {
    "away": "LA Clippers",
    "home": "Golden State Warriors",
-   "proj": 219.1,
+   "proj": 219.7,
    "proj_morning": 219.4,
-   "proj_report": 219.1,
+   "proj_report": 219.7,
    "model_used": "v2 + injury report",
-   "market_total": 215.5,
+   "market_total": 216.5,
    "venue_main_totals": {
     "Kalshi": 215.5,
     "Polymarket US": 215.5,
-    "Novig": 215.5
+    "Novig": 216.5
    },
    "lean": "OVER",
-   "gap": 3.6,
+   "gap": 3.2,
    "absences": [
     "Moses Moody",
     "Jimmy Butler III",
@@ -317,7 +317,7 @@
     "Jordan Miller",
     "Yanic Konan Niederhauser"
    ],
-   "captured_at": "2026-11-29T16:06+00:00",
+   "captured_at": "2026-11-29T23:27+00:00",
    "first_seen": {
     "time": "2026-11-29T13:41+00:00",
     "market_total": 215.5,
@@ -334,9 +334,9 @@
   "401910060": {
    "away": "Minnesota Timberwolves",
    "home": "Sacramento Kings",
-   "proj": 222.7,
+   "proj": 221.5,
    "proj_morning": 224.0,
-   "proj_report": 222.7,
+   "proj_report": 221.5,
    "model_used": "v2 + injury report",
    "market_total": 220.5,
    "venue_main_totals": {
@@ -345,7 +345,7 @@
     "Novig": 220.5
    },
    "lean": "OVER",
-   "gap": 2.2,
+   "gap": 1.0,
    "absences": [
     "Maxime Raynaud",
     "Zach LaVine",
@@ -355,7 +355,7 @@
     "Donte DiVincenzo",
     "Jaylen Clark"
    ],
-   "captured_at": "2026-11-29T16:06+00:00",
+   "captured_at": "2026-11-29T23:27+00:00",
    "first_seen": {
     "time": "2026-11-29T13:41+00:00",
     "market_total": 220.5,
@@ -370,5 +370,5 @@
    }
   }
  },
- "updated": "2026-11-29T16:06+00:00"
+ "updated": "2026-11-29T23:27+00:00"
 }
