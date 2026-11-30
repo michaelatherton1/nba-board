@@ -11,7 +11,7 @@
    "market_total": 213.5,
    "venue_main_totals": {
     "Kalshi": 212.5,
-    "Polymarket US": 212.5,
+    "Polymarket US": 213.5,
     "Novig": 213.5
    },
    "lean": "OVER",
@@ -25,7 +25,7 @@
     "Reece Beekman",
     "Tristan Vukcevic"
    ],
-   "captured_at": "2026-11-30T13:55+00:00",
+   "captured_at": "2026-11-30T16:25+00:00",
    "first_seen": {
     "time": "2026-11-30T13:55+00:00",
     "market_total": 213.5,
@@ -46,16 +46,16 @@
    "proj_morning": 218.8,
    "proj_report": 219.6,
    "model_used": "v2 morning-of",
-   "market_total": 218.5,
+   "market_total": 219.5,
    "venue_main_totals": {
     "Kalshi": 219.5,
-    "Polymarket US": 218.5,
-    "Novig": 218.5
+    "Polymarket US": 219.5,
+    "Novig": 219.5
    },
-   "lean": "OVER",
-   "gap": 0.3,
+   "lean": "UNDER",
+   "gap": -0.7,
    "absences": [],
-   "captured_at": "2026-11-30T13:55+00:00",
+   "captured_at": "2026-11-30T16:25+00:00",
    "first_seen": {
     "time": "2026-11-30T13:55+00:00",
     "market_total": 218.5,
@@ -93,7 +93,7 @@
     "Cason Wallace",
     "Jaylin Williams"
    ],
-   "captured_at": "2026-11-30T13:55+00:00",
+   "captured_at": "2026-11-30T16:25+00:00",
    "first_seen": {
     "time": "2026-11-30T13:55+00:00",
     "market_total": 225.5,
@@ -114,18 +114,18 @@
    "proj_morning": 222.1,
    "proj_report": 223.3,
    "model_used": "v2 morning-of",
-   "market_total": 221.5,
+   "market_total": 222.5,
    "venue_main_totals": {
     "Kalshi": 221.5,
     "Polymarket US": 221.5,
-    "Novig": 221.5
+    "Novig": 222.5
    },
-   "lean": "OVER",
-   "gap": 0.6,
+   "lean": "UNDER",
+   "gap": -0.4,
    "absences": [
     "Steven Adams"
    ],
-   "captured_at": "2026-11-30T13:55+00:00",
+   "captured_at": "2026-11-30T16:25+00:00",
    "first_seen": {
     "time": "2026-11-30T13:55+00:00",
     "market_total": 221.5,
@@ -146,20 +146,20 @@
    "proj_morning": 218.8,
    "proj_report": 221.3,
    "model_used": "v2 morning-of",
-   "market_total": 217.5,
+   "market_total": 219.5,
    "venue_main_totals": {
-    "Kalshi": 217.5,
-    "Polymarket US": 217.5,
-    "Novig": 217.5
+    "Kalshi": 219.5,
+    "Polymarket US": 219.5,
+    "Novig": 219.5
    },
-   "lean": "OVER",
-   "gap": 1.3,
+   "lean": "UNDER",
+   "gap": -0.7,
    "absences": [
     "Daniel Gafford",
     "Caleb Martin",
     "Dereck Lively II"
    ],
-   "captured_at": "2026-11-30T13:55+00:00",
+   "captured_at": "2026-11-30T16:25+00:00",
    "first_seen": {
     "time": "2026-11-30T13:55+00:00",
     "market_total": 217.5,
@@ -180,18 +180,18 @@
    "proj_morning": 227.6,
    "proj_report": 229.8,
    "model_used": "v2 morning-of",
-   "market_total": 225.5,
+   "market_total": 228.5,
    "venue_main_totals": {
-    "Kalshi": 224.5,
-    "Novig": 225.5,
-    "Polymarket US": 225.5
+    "Kalshi": 228.5,
+    "Novig": 228.5,
+    "Polymarket US": 228.5
    },
-   "lean": "OVER",
-   "gap": 2.1,
+   "lean": "UNDER",
+   "gap": -0.9,
    "absences": [
     "Myles Turner"
    ],
-   "captured_at": "2026-11-30T13:55+00:00",
+   "captured_at": "2026-11-30T16:25+00:00",
    "first_seen": {
     "time": "2026-11-30T13:55+00:00",
     "market_total": 225.5,
@@ -221,7 +221,7 @@
    "lean": "UNDER",
    "gap": -1.0,
    "absences": [],
-   "captured_at": "2026-11-30T13:55+00:00",
+   "captured_at": "2026-11-30T16:25+00:00",
    "first_seen": {
     "time": "2026-11-30T13:55+00:00",
     "market_total": 228.5,
@@ -236,5 +236,5 @@
    }
   }
  },
- "updated": "2026-11-30T13:55+00:00"
+ "updated": "2026-11-30T16:25+00:00"
 }
