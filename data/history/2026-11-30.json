@@ -188,16 +188,16 @@
    "proj_morning": null,
    "proj_report": null,
    "model_used": "v1",
-   "market_total": 231.5,
+   "market_total": 232.5,
    "venue_main_totals": {
-    "Kalshi": 230.5,
-    "Polymarket US": 230.5,
-    "Novig": 231.5
+    "Kalshi": 232.5,
+    "Polymarket US": 232.5,
+    "Novig": 232.5
    },
    "lean": "UNDER",
-   "gap": -2.6,
+   "gap": -3.6,
    "absences": [],
-   "captured_at": "2026-11-30T23:39+00:00",
+   "captured_at": "2026-12-01T02:45+00:00",
    "first_seen": {
     "time": "2026-11-30T13:55+00:00",
     "market_total": 228.5,
@@ -212,5 +212,5 @@
    }
   }
  },
- "updated": "2026-11-30T23:39+00:00"
+ "updated": "2026-12-01T02:45+00:00"
 }
