@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-01",
+ "games": {
+  "401910069": {
+   "away": "Memphis Grizzlies",
+   "home": "Philadelphia 76ers",
+   "proj": 223.3,
+   "proj_morning": null,
+   "proj_report": null,
+   "model_used": "v1",
+   "market_total": 226.5,
+   "venue_main_totals": {
+    "Kalshi": 226.5,
+    "Polymarket US": 226.5,
+    "Novig": 226.5
+   },
+   "lean": "UNDER",
+   "gap": -3.2,
+   "absences": [],
+   "captured_at": "2026-12-01T14:42+00:00",
+   "first_seen": {
+    "time": "2026-12-01T14:42+00:00",
+    "market_total": 226.5,
+    "venue_main_totals": {
+     "Kalshi": 226.5,
+     "Polymarket US": 226.5,
+     "Novig": 226.5
+    },
+    "proj_morning": 223.3,
+    "lean": "UNDER",
+    "gap": -3.2
+   }
+  },
+  "401910068": {
+   "away": "Indiana Pacers",
+   "home": "Cleveland Cavaliers",
+   "proj": 232.5,
+   "proj_morning": null,
+   "proj_report": null,
+   "model_used": "v1",
+   "market_total": 237.5,
+   "venue_main_totals": {
+    "Kalshi": 237.5,
+    "Novig": 237.5,
+    "Polymarket US": 237.5
+   },
+   "lean": "UNDER",
+   "gap": -5.0,
+   "absences": [],
+   "captured_at": "2026-12-01T14:42+00:00",
+   "first_seen": {
+    "time": "2026-12-01T14:42+00:00",
+    "market_total": 237.5,
+    "venue_main_totals": {
+     "Kalshi": 237.5,
+     "Novig": 237.5,
+     "Polymarket US": 237.5
+    },
+    "proj_morning": 232.5,
+    "lean": "UNDER",
+    "gap": -5.0
+   }
+  },
+  "401910070": {
+   "away": "Atlanta Hawks",
+   "home": "Miami Heat",
+   "proj": 236.0,
+   "proj_morning": null,
+   "proj_report": null,
+   "model_used": "v1",
+   "market_total": 233.5,
+   "venue_main_totals": {
+    "Kalshi": 233.5,
+    "Novig": 233.5,
+    "Polymarket US": 233.5
+   },
+   "lean": "OVER",
+   "gap": 2.5,
+   "absences": [],
+   "captured_at": "2026-12-01T14:42+00:00",
+   "first_seen": {
+    "time": "2026-12-01T14:42+00:00",
+    "market_total": 233.5,
+    "venue_main_totals": {
+     "Kalshi": 233.5,
+     "Novig": 233.5,
+     "Polymarket US": 233.5
+    },
+    "proj_morning": 236.0,
+    "lean": "OVER",
+    "gap": 2.5
+   }
+  },
+  "401910071": {
+   "away": "New York Knicks",
+   "home": "Chicago Bulls",
+   "proj": 220.8,
+   "proj_morning": null,
+   "proj_report": null,
+   "model_used": "v1",
+   "market_total": 222.5,
+   "venue_main_totals": {
+    "Kalshi": 222.5,
+    "Novig": 222.5,
+    "Polymarket US": 222.5
+   },
+   "lean": "UNDER",
+   "gap": -1.7,
+   "absences": [],
+   "captured_at": "2026-12-01T14:42+00:00",
+   "first_seen": {
+    "time": "2026-12-01T14:42+00:00",
+    "market_total": 222.5,
+    "venue_main_totals": {
+     "Kalshi": 222.5,
+     "Novig": 222.5,
+     "Polymarket US": 222.5
+    },
+    "proj_morning": 220.8,
+    "lean": "UNDER",
+    "gap": -1.7
+   }
+  },
+  "401910072": {
+   "away": "Toronto Raptors",
+   "home": "Houston Rockets",
+   "proj": 218.4,
+   "proj_morning": null,
+   "proj_report": null,
+   "model_used": "v1",
+   "market_total": 215.5,
+   "venue_main_totals": {
+    "Kalshi": 214.5,
+    "Novig": 215.5,
+    "Polymarket US": 215.5
+   },
+   "lean": "OVER",
+   "gap": 2.9,
+   "absences": [],
+   "captured_at": "2026-12-01T14:42+00:00",
+   "first_seen": {
+    "time": "2026-12-01T14:42+00:00",
+    "market_total": 215.5,
+    "venue_main_totals": {
+     "Kalshi": 214.5,
+     "Novig": 215.5,
+     "Polymarket US": 215.5
+    },
+    "proj_morning": 218.4,
+    "lean": "OVER",
+    "gap": 2.9
+   }
+  },
+  "401910073": {
+   "away": "LA Clippers",
+   "home": "Phoenix Suns",
+   "proj": 221.2,
+   "proj_morning": null,
+   "proj_report": null,
+   "model_used": "v1",
+   "market_total": 222.5,
+   "venue_main_totals": {
+    "Kalshi": 223.5,
+    "Polymarket US": 222.5,
+    "Novig": 222.5
+   },
+   "lean": "UNDER",
+   "gap": -1.3,
+   "absences": [],
+   "captured_at": "2026-12-01T14:42+00:00",
+   "first_seen": {
+    "time": "2026-12-01T14:42+00:00",
+    "market_total": 222.5,
+    "venue_main_totals": {
+     "Kalshi": 223.5,
+     "Polymarket US": 222.5,
+     "Novig": 222.5
+    },
+    "proj_morning": 221.2,
+    "lean": "UNDER",
+    "gap": -1.3
+   }
+  },
+  "401910075": {
+   "away": "Utah Jazz",
+   "home": "Golden State Warriors",
+   "proj": 218.2,
+   "proj_morning": null,
+   "proj_report": null,
+   "model_used": "v1",
+   "market_total": 215.5,
+   "venue_main_totals": {
+    "Kalshi": 214.5,
+    "Polymarket US": 215.5,
+    "Novig": 215.5
+   },
+   "lean": "OVER",
+   "gap": 2.7,
+   "absences": [],
+   "captured_at": "2026-12-01T14:42+00:00",
+   "first_seen": {
+    "time": "2026-12-01T14:42+00:00",
+    "market_total": 215.5,
+    "venue_main_totals": {
+     "Kalshi": 214.5,
+     "Polymarket US": 215.5,
+     "Novig": 215.5
+    },
+    "proj_morning": 218.2,
+    "lean": "OVER",
+    "gap": 2.7
+   }
+  },
+  "401910074": {
+   "away": "Minnesota Timberwolves",
+   "home": "Portland Trail Blazers",
+   "proj": 224.6,
+   "proj_morning": null,
+   "proj_report": null,
+   "model_used": "v1",
+   "market_total": 215.5,
+   "venue_main_totals": {
+    "Kalshi": 215.5,
+    "Novig": 215.5,
+    "Polymarket US": 215.5
+   },
+   "lean": "OVER",
+   "gap": 9.1,
+   "absences": [],
+   "captured_at": "2026-12-01T14:42+00:00",
+   "first_seen": {
+    "time": "2026-12-01T14:42+00:00",
+    "market_total": 215.5,
+    "venue_main_totals": {
+     "Kalshi": 215.5,
+     "Novig": 215.5,
+     "Polymarket US": 215.5
+    },
+    "proj_morning": 224.6,
+    "lean": "OVER",
+    "gap": 9.1
+   }
+  }
+ },
+ "updated": "2026-12-01T14:42+00:00"
+}
