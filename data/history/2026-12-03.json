@@ -8,16 +8,16 @@
    "proj_morning": null,
    "proj_report": null,
    "model_used": "v1",
-   "market_total": 231.5,
+   "market_total": 230.5,
    "venue_main_totals": {
     "Kalshi": 231.5,
-    "Novig": 231.5,
-    "Polymarket US": 231.5
+    "Novig": 230.5,
+    "Polymarket US": 230.5
    },
    "lean": "UNDER",
-   "gap": -1.5,
+   "gap": -0.5,
    "absences": [],
-   "captured_at": "2026-12-03T14:58+00:00",
+   "captured_at": "2026-12-03T17:25+00:00",
    "first_seen": {
     "time": "2026-12-03T14:58+00:00",
     "market_total": 231.5,
@@ -47,7 +47,7 @@
    "lean": "UNDER",
    "gap": -1.3,
    "absences": [],
-   "captured_at": "2026-12-03T14:58+00:00",
+   "captured_at": "2026-12-03T17:25+00:00",
    "first_seen": {
     "time": "2026-12-03T14:58+00:00",
     "market_total": 236.5,
@@ -68,16 +68,16 @@
    "proj_morning": null,
    "proj_report": null,
    "model_used": "v1",
-   "market_total": 224.5,
+   "market_total": 225.5,
    "venue_main_totals": {
-    "Kalshi": 224.5,
-    "Polymarket US": 224.5,
-    "Novig": 224.5
+    "Kalshi": 226.5,
+    "Polymarket US": 225.5,
+    "Novig": 225.5
    },
-   "lean": "OVER",
-   "gap": 0.4,
+   "lean": "UNDER",
+   "gap": -0.6,
    "absences": [],
-   "captured_at": "2026-12-03T14:58+00:00",
+   "captured_at": "2026-12-03T17:25+00:00",
    "first_seen": {
     "time": "2026-12-03T14:58+00:00",
     "market_total": 224.5,
@@ -92,5 +92,5 @@
    }
   }
  },
- "updated": "2026-12-03T14:58+00:00"
+ "updated": "2026-12-03T17:25+00:00"
 }
