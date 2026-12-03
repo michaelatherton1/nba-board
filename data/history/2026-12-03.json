@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-03",
+ "games": {
+  "401910086": {
+   "away": "Washington Wizards",
+   "home": "Miami Heat",
+   "proj": 230.0,
+   "proj_morning": null,
+   "proj_report": null,
+   "model_used": "v1",
+   "market_total": 231.5,
+   "venue_main_totals": {
+    "Kalshi": 231.5,
+    "Novig": 231.5,
+    "Polymarket US": 231.5
+   },
+   "lean": "UNDER",
+   "gap": -1.5,
+   "absences": [],
+   "captured_at": "2026-12-03T14:58+00:00",
+   "first_seen": {
+    "time": "2026-12-03T14:58+00:00",
+    "market_total": 231.5,
+    "venue_main_totals": {
+     "Kalshi": 231.5,
+     "Novig": 231.5,
+     "Polymarket US": 231.5
+    },
+    "proj_morning": 230.0,
+    "lean": "UNDER",
+    "gap": -1.5
+   }
+  },
+  "401910087": {
+   "away": "Cleveland Cavaliers",
+   "home": "Chicago Bulls",
+   "proj": 235.2,
+   "proj_morning": null,
+   "proj_report": null,
+   "model_used": "v1",
+   "market_total": 236.5,
+   "venue_main_totals": {
+    "Kalshi": 236.5,
+    "Novig": 236.5,
+    "Polymarket US": 236.5
+   },
+   "lean": "UNDER",
+   "gap": -1.3,
+   "absences": [],
+   "captured_at": "2026-12-03T14:58+00:00",
+   "first_seen": {
+    "time": "2026-12-03T14:58+00:00",
+    "market_total": 236.5,
+    "venue_main_totals": {
+     "Kalshi": 236.5,
+     "Novig": 236.5,
+     "Polymarket US": 236.5
+    },
+    "proj_morning": 235.2,
+    "lean": "UNDER",
+    "gap": -1.3
+   }
+  },
+  "401910089": {
+   "away": "Utah Jazz",
+   "home": "Portland Trail Blazers",
+   "proj": 224.9,
+   "proj_morning": null,
+   "proj_report": null,
+   "model_used": "v1",
+   "market_total": 224.5,
+   "venue_main_totals": {
+    "Kalshi": 224.5,
+    "Polymarket US": 224.5,
+    "Novig": 224.5
+   },
+   "lean": "OVER",
+   "gap": 0.4,
+   "absences": [],
+   "captured_at": "2026-12-03T14:58+00:00",
+   "first_seen": {
+    "time": "2026-12-03T14:58+00:00",
+    "market_total": 224.5,
+    "venue_main_totals": {
+     "Kalshi": 224.5,
+     "Polymarket US": 224.5,
+     "Novig": 224.5
+    },
+    "proj_morning": 224.9,
+    "lean": "OVER",
+    "gap": 0.4
+   }
+  }
+ },
+ "updated": "2026-12-03T14:58+00:00"
+}
