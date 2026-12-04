@@ -22,7 +22,7 @@
     "Jaylen Brown",
     "Dean Wade"
    ],
-   "captured_at": "2026-12-04T13:51+00:00",
+   "captured_at": "2026-12-04T16:25+00:00",
    "first_seen": {
     "time": "2026-12-04T13:51+00:00",
     "market_total": 226.5,
@@ -47,7 +47,7 @@
    "venue_main_totals": {
     "Kalshi": 224.5,
     "Novig": 224.5,
-    "Polymarket US": 224.5
+    "Polymarket US": 223.5
    },
    "lean": "OVER",
    "gap": 5.5,
@@ -56,7 +56,7 @@
     "Dereck Lively II",
     "Tobias Harris"
    ],
-   "captured_at": "2026-12-04T13:51+00:00",
+   "captured_at": "2026-12-04T16:25+00:00",
    "first_seen": {
     "time": "2026-12-04T13:51+00:00",
     "market_total": 224.5,
@@ -71,5 +71,5 @@
    }
   }
  },
- "updated": "2026-12-04T13:51+00:00"
+ "updated": "2026-12-04T16:25+00:00"
 }
