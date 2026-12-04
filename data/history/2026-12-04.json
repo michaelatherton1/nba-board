@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-04",
+ "games": {
+  "401909450": {
+   "away": "Philadelphia 76ers",
+   "home": "Atlanta Hawks",
+   "proj": 228.7,
+   "proj_morning": 227.2,
+   "proj_report": 228.7,
+   "model_used": "v2 + injury report",
+   "market_total": 226.5,
+   "venue_main_totals": {
+    "Kalshi": 226.5,
+    "Polymarket US": 226.5,
+    "Novig": 226.5
+   },
+   "lean": "OVER",
+   "gap": 2.2,
+   "absences": [
+    "CJ McCollum",
+    "Jalen Wilson",
+    "Jaylen Brown",
+    "Dean Wade"
+   ],
+   "captured_at": "2026-12-04T13:51+00:00",
+   "first_seen": {
+    "time": "2026-12-04T13:51+00:00",
+    "market_total": 226.5,
+    "venue_main_totals": {
+     "Kalshi": 226.5,
+     "Polymarket US": 226.5,
+     "Novig": 226.5
+    },
+    "proj_morning": 227.2,
+    "lean": "OVER",
+    "gap": 0.7
+   }
+  },
+  "401909451": {
+   "away": "San Antonio Spurs",
+   "home": "Dallas Mavericks",
+   "proj": 230.0,
+   "proj_morning": 228.6,
+   "proj_report": 230.0,
+   "model_used": "v2 + injury report",
+   "market_total": 224.5,
+   "venue_main_totals": {
+    "Kalshi": 224.5,
+    "Novig": 224.5,
+    "Polymarket US": 224.5
+   },
+   "lean": "OVER",
+   "gap": 5.5,
+   "absences": [
+    "Caleb Martin",
+    "Dereck Lively II",
+    "Tobias Harris"
+   ],
+   "captured_at": "2026-12-04T13:51+00:00",
+   "first_seen": {
+    "time": "2026-12-04T13:51+00:00",
+    "market_total": 224.5,
+    "venue_main_totals": {
+     "Kalshi": 224.5,
+     "Novig": 224.5,
+     "Polymarket US": 224.5
+    },
+    "proj_morning": 228.6,
+    "lean": "OVER",
+    "gap": 4.1
+   }
+  }
+ },
+ "updated": "2026-12-04T13:51+00:00"
+}
