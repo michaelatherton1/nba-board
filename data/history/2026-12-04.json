@@ -4,25 +4,25 @@
   "401909450": {
    "away": "Philadelphia 76ers",
    "home": "Atlanta Hawks",
-   "proj": 228.7,
+   "proj": 228.3,
    "proj_morning": 227.2,
-   "proj_report": 228.7,
+   "proj_report": 228.3,
    "model_used": "v2 + injury report",
-   "market_total": 226.5,
+   "market_total": 225.5,
    "venue_main_totals": {
     "Kalshi": 226.5,
-    "Polymarket US": 226.5,
-    "Novig": 226.5
+    "Novig": 225.5,
+    "Polymarket US": 224.5
    },
    "lean": "OVER",
-   "gap": 2.2,
+   "gap": 2.8,
    "absences": [
     "CJ McCollum",
     "Jalen Wilson",
     "Jaylen Brown",
     "Dean Wade"
    ],
-   "captured_at": "2026-12-04T16:25+00:00",
+   "captured_at": "2026-12-04T23:38+00:00",
    "first_seen": {
     "time": "2026-12-04T13:51+00:00",
     "market_total": 226.5,
@@ -47,7 +47,7 @@
    "venue_main_totals": {
     "Kalshi": 224.5,
     "Novig": 224.5,
-    "Polymarket US": 223.5
+    "Polymarket US": 224.5
    },
    "lean": "OVER",
    "gap": 5.5,
@@ -56,7 +56,7 @@
     "Dereck Lively II",
     "Tobias Harris"
    ],
-   "captured_at": "2026-12-04T16:25+00:00",
+   "captured_at": "2026-12-04T23:38+00:00",
    "first_seen": {
     "time": "2026-12-04T13:51+00:00",
     "market_total": 224.5,
@@ -71,5 +71,5 @@
    }
   }
  },
- "updated": "2026-12-04T16:25+00:00"
+ "updated": "2026-12-04T23:38+00:00"
 }
