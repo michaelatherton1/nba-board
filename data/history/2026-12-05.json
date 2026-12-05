@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-05",
+ "games": {
+  "401909452": {
+   "away": "Boston Celtics",
+   "home": "Detroit Pistons",
+   "proj": 209.1,
+   "proj_morning": 209.0,
+   "proj_report": 209.1,
+   "model_used": "v2 + injury report",
+   "market_total": 206.5,
+   "venue_main_totals": {
+    "Kalshi": 206.5,
+    "Polymarket US": 206.5,
+    "Novig": 206.5
+   },
+   "lean": "OVER",
+   "gap": 2.6,
+   "absences": [
+    "Cade Cunningham",
+    "Jalen Duren",
+    "Taurean Prince"
+   ],
+   "captured_at": "2026-12-05T13:44+00:00",
+   "first_seen": {
+    "time": "2026-12-05T13:44+00:00",
+    "market_total": 206.5,
+    "venue_main_totals": {
+     "Kalshi": 206.5,
+     "Polymarket US": 206.5,
+     "Novig": 206.5
+    },
+    "proj_morning": 209.0,
+    "lean": "OVER",
+    "gap": 2.5
+   }
+  },
+  "401909453": {
+   "away": "Memphis Grizzlies",
+   "home": "Portland Trail Blazers",
+   "proj": 224.1,
+   "proj_morning": 225.1,
+   "proj_report": 224.1,
+   "model_used": "v2 + injury report",
+   "market_total": 224.5,
+   "venue_main_totals": {
+    "Kalshi": 224.5,
+    "Polymarket US": 224.5,
+    "Novig": 224.5
+   },
+   "lean": "UNDER",
+   "gap": -0.4,
+   "absences": [
+    "Damian Lillard",
+    "Jrue Holiday",
+    "Shaedon Sharpe",
+    "Robert Williams III",
+    "Cameron Boozer",
+    "Jerami Grant",
+    "Scotty Pippen Jr.",
+    "GG Jackson"
+   ],
+   "captured_at": "2026-12-05T13:44+00:00",
+   "first_seen": {
+    "time": "2026-12-05T13:44+00:00",
+    "market_total": 224.5,
+    "venue_main_totals": {
+     "Kalshi": 224.5,
+     "Polymarket US": 224.5,
+     "Novig": 224.5
+    },
+    "proj_morning": 225.1,
+    "lean": "OVER",
+    "gap": 0.6
+   }
+  }
+ },
+ "updated": "2026-12-05T13:44+00:00"
+}
