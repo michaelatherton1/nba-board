@@ -21,7 +21,7 @@
     "Jalen Duren",
     "Taurean Prince"
    ],
-   "captured_at": "2026-12-05T13:44+00:00",
+   "captured_at": "2026-12-05T16:07+00:00",
    "first_seen": {
     "time": "2026-12-05T13:44+00:00",
     "market_total": 206.5,
@@ -42,14 +42,14 @@
    "proj_morning": 225.1,
    "proj_report": 224.1,
    "model_used": "v2 + injury report",
-   "market_total": 224.5,
+   "market_total": 223.5,
    "venue_main_totals": {
     "Kalshi": 224.5,
-    "Polymarket US": 224.5,
-    "Novig": 224.5
+    "Polymarket US": 223.5,
+    "Novig": 223.5
    },
-   "lean": "UNDER",
-   "gap": -0.4,
+   "lean": "OVER",
+   "gap": 0.6,
    "absences": [
     "Damian Lillard",
     "Jrue Holiday",
@@ -60,7 +60,7 @@
     "Scotty Pippen Jr.",
     "GG Jackson"
    ],
-   "captured_at": "2026-12-05T13:44+00:00",
+   "captured_at": "2026-12-05T16:07+00:00",
    "first_seen": {
     "time": "2026-12-05T13:44+00:00",
     "market_total": 224.5,
@@ -75,5 +75,5 @@
    }
   }
  },
- "updated": "2026-12-05T13:44+00:00"
+ "updated": "2026-12-05T16:07+00:00"
 }
