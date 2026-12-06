@@ -146,20 +146,21 @@
   "401937100": {
    "away": "LA Clippers",
    "home": "Minnesota Timberwolves",
-   "proj": 220.0,
+   "proj": 221.0,
    "proj_morning": 221.5,
-   "proj_report": 220.0,
+   "proj_report": 221.0,
    "model_used": "v2 + injury report",
-   "market_total": 215.5,
+   "market_total": 216.5,
    "venue_main_totals": {
-    "Kalshi": 215.5,
-    "Polymarket US": 215.5,
-    "Novig": 215.5
+    "Kalshi": 217.5,
+    "Polymarket US": 216.5,
+    "Novig": 216.5
    },
    "lean": "OVER",
    "gap": 4.5,
    "absences": [
     "Anthony Edwards",
+    "Jaden McDaniels",
     "LaMelo Ball",
     "Donte DiVincenzo",
     "Jaylen Clark",
@@ -167,7 +168,7 @@
     "Jordan Miller",
     "Yanic Konan Niederhauser"
    ],
-   "captured_at": "2026-12-06T16:08+00:00",
+   "captured_at": "2026-12-06T23:26+00:00",
    "first_seen": {
     "time": "2026-12-06T13:40+00:00",
     "market_total": 217.5,
@@ -184,25 +185,26 @@
   "401937101": {
    "away": "Los Angeles Lakers",
    "home": "Oklahoma City Thunder",
-   "proj": 225.2,
+   "proj": 225.5,
    "proj_morning": 225.2,
-   "proj_report": 225.2,
+   "proj_report": 225.5,
    "model_used": "v2 + injury report",
-   "market_total": 223.5,
+   "market_total": 222.5,
    "venue_main_totals": {
     "Kalshi": 223.5,
     "Polymarket US": 222.5,
-    "Novig": 223.5
+    "Novig": 222.5
    },
    "lean": "OVER",
-   "gap": 1.7,
+   "gap": 3.0,
    "absences": [
     "Chet Holmgren",
     "Jalen Williams",
     "Cason Wallace",
-    "Jaylin Williams"
+    "Jaylin Williams",
+    "Josh Dix"
    ],
-   "captured_at": "2026-12-06T16:08+00:00",
+   "captured_at": "2026-12-06T23:26+00:00",
    "first_seen": {
     "time": "2026-12-06T13:40+00:00",
     "market_total": 225.5,
@@ -237,7 +239,7 @@
     "Bryce Hopkins",
     "Zach LaVine"
    ],
-   "captured_at": "2026-12-06T16:08+00:00",
+   "captured_at": "2026-12-06T23:26+00:00",
    "first_seen": {
     "time": "2026-12-06T13:40+00:00",
     "market_total": 229.5,
@@ -252,5 +254,5 @@
    }
   }
  },
- "updated": "2026-12-06T16:08+00:00"
+ "updated": "2026-12-06T23:26+00:00"
 }
