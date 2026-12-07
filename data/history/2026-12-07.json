@@ -4,26 +4,25 @@
   "401937103": {
    "away": "Miami Heat",
    "home": "Indiana Pacers",
-   "proj": 234.6,
+   "proj": 234.8,
    "proj_morning": 236.7,
-   "proj_report": 234.6,
+   "proj_report": 234.8,
    "model_used": "v2 + injury report",
    "market_total": 235.5,
    "venue_main_totals": {
-    "Kalshi": 236.5,
-    "Polymarket US": 234.5,
+    "Kalshi": 234.5,
+    "Polymarket US": 235.5,
     "Novig": 235.5
    },
    "lean": "UNDER",
-   "gap": -0.9,
+   "gap": -0.7,
    "absences": [
     "Johnny Furphy",
     "Quenton Jackson",
     "Ben Sheppard",
-    "Giannis Antetokounmpo",
-    "Pelle Larsson"
+    "Giannis Antetokounmpo"
    ],
-   "captured_at": "2026-12-07T13:56+00:00",
+   "captured_at": "2026-12-07T16:29+00:00",
    "first_seen": {
     "time": "2026-12-07T13:56+00:00",
     "market_total": 235.5,
@@ -47,7 +46,7 @@
    "market_total": 208.5,
    "venue_main_totals": {
     "Kalshi": 209.5,
-    "Polymarket US": 209.5,
+    "Polymarket US": 208.5,
     "Novig": 208.5
    },
    "lean": "OVER",
@@ -59,7 +58,7 @@
     "Coby White",
     "Michael Ajayi"
    ],
-   "captured_at": "2026-12-07T13:56+00:00",
+   "captured_at": "2026-12-07T16:29+00:00",
    "first_seen": {
     "time": "2026-12-07T13:56+00:00",
     "market_total": 208.5,
@@ -80,14 +79,14 @@
    "proj_morning": 230.9,
    "proj_report": 229.8,
    "model_used": "v2 + injury report",
-   "market_total": 230.5,
+   "market_total": 228.5,
    "venue_main_totals": {
-    "Kalshi": 230.5,
-    "Polymarket US": 230.5,
-    "Novig": 230.5
+    "Kalshi": 228.5,
+    "Polymarket US": 228.5,
+    "Novig": 228.5
    },
-   "lean": "UNDER",
-   "gap": -0.7,
+   "lean": "OVER",
+   "gap": 1.3,
    "absences": [
     "Norman Powell",
     "Caleb Wilson",
@@ -97,7 +96,7 @@
     "Moritz Wagner",
     "Chaney Johnson"
    ],
-   "captured_at": "2026-12-07T13:56+00:00",
+   "captured_at": "2026-12-07T16:29+00:00",
    "first_seen": {
     "time": "2026-12-07T13:56+00:00",
     "market_total": 230.5,
@@ -118,14 +117,14 @@
    "proj_morning": 229.1,
    "proj_report": 230.2,
    "model_used": "v2 + injury report",
-   "market_total": 231.5,
+   "market_total": 232.5,
    "venue_main_totals": {
-    "Kalshi": 231.5,
-    "Polymarket US": 231.5,
-    "Novig": 231.5
+    "Kalshi": 233.5,
+    "Polymarket US": 232.5,
+    "Novig": 232.5
    },
    "lean": "UNDER",
-   "gap": -1.3,
+   "gap": -2.3,
    "absences": [
     "Julian Reese",
     "Bennedict Mathurin",
@@ -136,7 +135,7 @@
     "Kristaps Porzingis",
     "Gary Payton II"
    ],
-   "captured_at": "2026-12-07T13:56+00:00",
+   "captured_at": "2026-12-07T16:29+00:00",
    "first_seen": {
     "time": "2026-12-07T13:56+00:00",
     "market_total": 231.5,
@@ -151,5 +150,5 @@
    }
   }
  },
- "updated": "2026-12-07T13:56+00:00"
+ "updated": "2026-12-07T16:29+00:00"
 }
