@@ -225,21 +225,21 @@
    "proj_morning": 229.2,
    "proj_report": 228.1,
    "model_used": "v2 + injury report",
-   "market_total": 230.5,
+   "market_total": 231.5,
    "venue_main_totals": {
     "Kalshi": 230.5,
-    "Polymarket US": 230.5,
-    "Novig": 230.5
+    "Polymarket US": 231.5,
+    "Novig": 231.5
    },
    "lean": "UNDER",
-   "gap": -2.4,
+   "gap": -3.4,
    "absences": [
     "Spencer Jones",
     "Cam Whitmore",
     "Bryce Hopkins",
     "Zach LaVine"
    ],
-   "captured_at": "2026-12-06T23:26+00:00",
+   "captured_at": "2026-12-07T01:58+00:00",
    "first_seen": {
     "time": "2026-12-06T13:40+00:00",
     "market_total": 229.5,
@@ -254,5 +254,5 @@
    }
   }
  },
- "updated": "2026-12-06T23:26+00:00"
+ "updated": "2026-12-07T01:58+00:00"
 }
