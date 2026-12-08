@@ -20,7 +20,7 @@
     "CJ McCollum",
     "Luguentz Dort"
    ],
-   "captured_at": "2026-12-08T13:51+00:00",
+   "captured_at": "2026-12-08T16:29+00:00",
    "first_seen": {
     "time": "2026-12-08T13:51+00:00",
     "market_total": 217.5,
@@ -41,14 +41,14 @@
    "proj_morning": 224.6,
    "proj_report": 222.5,
    "model_used": "v2 + injury report",
-   "market_total": 219.5,
+   "market_total": 218.5,
    "venue_main_totals": {
     "Kalshi": 218.5,
     "Polymarket US": 218.5,
-    "Novig": 219.5
+    "Novig": 218.5
    },
    "lean": "OVER",
-   "gap": 3.0,
+   "gap": 4.0,
    "absences": [
     "Cameron Boozer",
     "Cedric Coward",
@@ -58,7 +58,7 @@
     "GG Jackson",
     "Tobias Harris"
    ],
-   "captured_at": "2026-12-08T13:51+00:00",
+   "captured_at": "2026-12-08T16:29+00:00",
    "first_seen": {
     "time": "2026-12-08T13:51+00:00",
     "market_total": 219.5,
@@ -73,5 +73,5 @@
    }
   }
  },
- "updated": "2026-12-08T13:51+00:00"
+ "updated": "2026-12-08T16:29+00:00"
 }
