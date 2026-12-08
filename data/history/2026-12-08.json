@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-08",
+ "games": {
+  "401937079": {
+   "away": "Boston Celtics",
+   "home": "Atlanta Hawks",
+   "proj": 222.0,
+   "proj_morning": 220.9,
+   "proj_report": 222.0,
+   "model_used": "v2 + injury report",
+   "market_total": 217.5,
+   "venue_main_totals": {
+    "Kalshi": 216.5,
+    "Polymarket US": 217.5,
+    "Novig": 217.5
+   },
+   "lean": "OVER",
+   "gap": 4.5,
+   "absences": [
+    "CJ McCollum",
+    "Luguentz Dort"
+   ],
+   "captured_at": "2026-12-08T13:51+00:00",
+   "first_seen": {
+    "time": "2026-12-08T13:51+00:00",
+    "market_total": 217.5,
+    "venue_main_totals": {
+     "Kalshi": 216.5,
+     "Polymarket US": 217.5,
+     "Novig": 217.5
+    },
+    "proj_morning": 220.9,
+    "lean": "OVER",
+    "gap": 3.4
+   }
+  },
+  "401937080": {
+   "away": "San Antonio Spurs",
+   "home": "Memphis Grizzlies",
+   "proj": 222.5,
+   "proj_morning": 224.6,
+   "proj_report": 222.5,
+   "model_used": "v2 + injury report",
+   "market_total": 219.5,
+   "venue_main_totals": {
+    "Kalshi": 218.5,
+    "Polymarket US": 218.5,
+    "Novig": 219.5
+   },
+   "lean": "OVER",
+   "gap": 3.0,
+   "absences": [
+    "Cameron Boozer",
+    "Cedric Coward",
+    "Ty Jerome",
+    "Jerami Grant",
+    "Scotty Pippen Jr.",
+    "GG Jackson",
+    "Tobias Harris"
+   ],
+   "captured_at": "2026-12-08T13:51+00:00",
+   "first_seen": {
+    "time": "2026-12-08T13:51+00:00",
+    "market_total": 219.5,
+    "venue_main_totals": {
+     "Kalshi": 218.5,
+     "Polymarket US": 218.5,
+     "Novig": 219.5
+    },
+    "proj_morning": 224.6,
+    "lean": "OVER",
+    "gap": 5.1
+   }
+  }
+ },
+ "updated": "2026-12-08T13:51+00:00"
+}
