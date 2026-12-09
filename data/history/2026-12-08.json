@@ -37,29 +37,27 @@
   "401937080": {
    "away": "San Antonio Spurs",
    "home": "Memphis Grizzlies",
-   "proj": 222.4,
+   "proj": 222.6,
    "proj_morning": 224.6,
-   "proj_report": 222.4,
+   "proj_report": 222.6,
    "model_used": "v2 + injury report",
-   "market_total": 216.5,
+   "market_total": 217.5,
    "venue_main_totals": {
-    "Kalshi": 216.5,
-    "Polymarket US": 216.5,
-    "Novig": 216.5
+    "Kalshi": 218.5,
+    "Polymarket US": 217.5,
+    "Novig": 217.5
    },
    "lean": "OVER",
-   "gap": 5.9,
+   "gap": 5.1,
    "absences": [
     "Cameron Boozer",
-    "Cedric Coward",
     "Ty Jerome",
     "Jerami Grant",
-    "Scotty Pippen Jr.",
     "GG Jackson",
     "Tobias Harris",
     "Luke Kornet"
    ],
-   "captured_at": "2026-12-08T23:41+00:00",
+   "captured_at": "2026-12-09T01:58+00:00",
    "first_seen": {
     "time": "2026-12-08T13:51+00:00",
     "market_total": 219.5,
@@ -74,5 +72,5 @@
    }
   }
  },
- "updated": "2026-12-08T23:41+00:00"
+ "updated": "2026-12-09T01:58+00:00"
 }
