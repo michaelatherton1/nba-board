@@ -96,7 +96,11 @@ class ModelV2:
                 row.update({f"{side}_{k}": v for k, v in fm.items()})
                 d = _day(r.game_date) if dates is not None else None
                 ok = feed_ok and (dates is None or d in dates)   # report must cover this game's date
-                probs, absences, covered = self._report_probs(team, inj_by_team.get((team, d)), sp, ok)
+                try:
+                    probs, absences, covered = self._report_probs(team, inj_by_team.get((team, d)), sp, ok)
+                except Exception as e:   # one team's bad data shouldn't drop the whole slate to v1
+                    log.warning("injury report for %s skipped (morning-of used): %s", team, e)
+                    probs, absences, covered = None, [], False
                 info[side] = (covered, absences)
                 ft = self.av.features(team, r.season, probs if covered else None, "tip")
                 row.update({f"{side}_{k}": v for k, v in ft.items()})
@@ -131,8 +135,9 @@ class ModelV2:
                 aid = self._match_name(team, x.player_name)
             if aid is not None:
                 listed[int(aid)] = st
-        la = {int(k): v for k, v in self.av.last_avail[team].items()}
-        role = {int(k): v for k, v in self.av.role.items() if int(k) in la or int(k) in listed}
+        # box scores occasionally carry a player with no athlete id (NaN); he can't be matched to a report line
+        la = {int(k): v for k, v in self.av.last_avail[team].items() if pd.notna(k)}
+        role = {int(k): v for k, v in self.av.role.items() if pd.notna(k) and (int(k) in la or int(k) in listed)}
         probs = IL.report_availability(listed, la, role, sp, rot=AV.ROT, role_prior=AV.ROLE_PRIOR)
         absences = []
         for pid, st in listed.items():
