@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-11",
+ "games": {
+  "401909456": {
+   "away": "San Antonio Spurs",
+   "home": "Boston Celtics",
+   "proj": 222.9,
+   "proj_morning": 221.1,
+   "proj_report": 222.9,
+   "model_used": "v2 + injury report",
+   "market_total": 214.5,
+   "venue_main_totals": {
+    "Kalshi": 213.5,
+    "Polymarket US": 213.5,
+    "Novig": 214.5
+   },
+   "lean": "OVER",
+   "gap": 8.4,
+   "absences": [
+    "Victor Wembanyama",
+    "Tobias Harris",
+    "Dylan Harper",
+    "Keldon Johnson",
+    "Luke Kornet"
+   ],
+   "captured_at": "2026-12-11T14:20+00:00",
+   "first_seen": {
+    "time": "2026-12-11T14:20+00:00",
+    "market_total": 214.5,
+    "venue_main_totals": {
+     "Kalshi": 213.5,
+     "Polymarket US": 213.5,
+     "Novig": 214.5
+    },
+    "proj_morning": 221.1,
+    "lean": "OVER",
+    "gap": 6.6
+   }
+  }
+ },
+ "updated": "2026-12-11T14:20+00:00"
+}
