@@ -4,9 +4,9 @@
   "401910098": {
    "away": "Boston Celtics",
    "home": "Brooklyn Nets",
-   "proj": 215.9,
+   "proj": 213.4,
    "proj_morning": 212.2,
-   "proj_report": 215.9,
+   "proj_report": 213.4,
    "model_used": "v2 + injury report",
    "market_total": 213.5,
    "venue_main_totals": {
@@ -14,8 +14,8 @@
     "Polymarket US": 212.5,
     "Novig": 213.5
    },
-   "lean": "OVER",
-   "gap": 2.4,
+   "lean": "UNDER",
+   "gap": -0.1,
    "absences": [
     "Nolan Traore",
     "Ben Saraf",
@@ -23,9 +23,10 @@
     "Moritz Wagner",
     "Grant Nelson",
     "Paul George",
+    "Payton Pritchard",
     "Neemias Queta"
    ],
-   "captured_at": "2026-12-13T13:58+00:00",
+   "captured_at": "2026-12-13T16:27+00:00",
    "first_seen": {
     "time": "2026-12-13T13:58+00:00",
     "market_total": 213.5,
@@ -46,14 +47,14 @@
    "proj_morning": 224.3,
    "proj_report": 225.8,
    "model_used": "v2 + injury report",
-   "market_total": 222.5,
+   "market_total": 221.5,
    "venue_main_totals": {
-    "Kalshi": 222.5,
-    "Novig": 222.5,
-    "Polymarket US": 222.5
+    "Kalshi": 220.5,
+    "Novig": 221.5,
+    "Polymarket US": 221.5
    },
    "lean": "OVER",
-   "gap": 3.3,
+   "gap": 4.3,
    "absences": [
     "Chet Holmgren",
     "Jalen Williams",
@@ -64,7 +65,7 @@
     "Collin Murray-Boyles",
     "Malachi Smith"
    ],
-   "captured_at": "2026-12-13T13:58+00:00",
+   "captured_at": "2026-12-13T16:27+00:00",
    "first_seen": {
     "time": "2026-12-13T13:58+00:00",
     "market_total": 222.5,
@@ -104,7 +105,7 @@
     "Taurean Prince",
     "Javonte Green"
    ],
-   "captured_at": "2026-12-13T13:58+00:00",
+   "captured_at": "2026-12-13T16:27+00:00",
    "first_seen": {
     "time": "2026-12-13T13:58+00:00",
     "market_total": 218.5,
@@ -139,7 +140,7 @@
     "Leonard Miller",
     "Jaylin Sellers"
    ],
-   "captured_at": "2026-12-13T13:58+00:00",
+   "captured_at": "2026-12-13T16:27+00:00",
    "first_seen": {
     "time": "2026-12-13T13:58+00:00",
     "market_total": 227.5,
@@ -162,7 +163,7 @@
    "model_used": "v2 + injury report",
    "market_total": 220.5,
    "venue_main_totals": {
-    "Kalshi": 221.5,
+    "Kalshi": 219.5,
     "Novig": 220.5,
     "Polymarket US": 220.5
    },
@@ -178,7 +179,7 @@
     "Jordan Miller",
     "Yanic Konan Niederhauser"
    ],
-   "captured_at": "2026-12-13T13:58+00:00",
+   "captured_at": "2026-12-13T16:27+00:00",
    "first_seen": {
     "time": "2026-12-13T13:58+00:00",
     "market_total": 220.5,
@@ -199,14 +200,14 @@
    "proj_morning": 231.8,
    "proj_report": 231.7,
    "model_used": "v2 + injury report",
-   "market_total": 231.5,
+   "market_total": 230.5,
    "venue_main_totals": {
     "Kalshi": 231.5,
-    "Novig": 231.5,
-    "Polymarket US": 231.5
+    "Novig": 230.5,
+    "Polymarket US": 230.5
    },
    "lean": "OVER",
-   "gap": 0.2,
+   "gap": 1.2,
    "absences": [
     "Keegan Murray",
     "Julian Reese",
@@ -214,7 +215,7 @@
     "Jaron Pierre Jr.",
     "Karlo Matkovic"
    ],
-   "captured_at": "2026-12-13T13:58+00:00",
+   "captured_at": "2026-12-13T16:27+00:00",
    "first_seen": {
     "time": "2026-12-13T13:58+00:00",
     "market_total": 231.5,
@@ -229,5 +230,5 @@
    }
   }
  },
- "updated": "2026-12-13T13:58+00:00"
+ "updated": "2026-12-13T16:27+00:00"
 }
