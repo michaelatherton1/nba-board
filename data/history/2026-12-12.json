@@ -226,24 +226,22 @@
    "proj_morning": 235.6,
    "proj_report": 237.6,
    "model_used": "v2 + injury report",
-   "market_total": 235.5,
+   "market_total": 237.5,
    "venue_main_totals": {
-    "Kalshi": 235.5,
-    "Novig": 235.5,
-    "Polymarket US": 235.5
+    "Kalshi": 237.5,
+    "Novig": 237.5,
+    "Polymarket US": 236.5
    },
    "lean": "OVER",
-   "gap": 2.1,
+   "gap": 0.1,
    "absences": [
     "Jaren Jackson Jr.",
-    "Svi Mykhailiuk",
-    "Jusuf Nurkic",
     "Josh Green",
     "Spencer Jones",
     "Cam Whitmore",
     "Bryce Hopkins"
    ],
-   "captured_at": "2026-12-12T23:40+00:00",
+   "captured_at": "2026-12-13T02:22+00:00",
    "first_seen": {
     "time": "2026-12-12T13:56+00:00",
     "market_total": 235.5,
@@ -260,9 +258,9 @@
   "401910097": {
    "away": "Atlanta Hawks",
    "home": "Portland Trail Blazers",
-   "proj": 226.8,
+   "proj": 226.7,
    "proj_morning": 226.4,
-   "proj_report": 226.8,
+   "proj_report": 226.7,
    "model_used": "v2 + injury report",
    "market_total": 227.5,
    "venue_main_totals": {
@@ -271,7 +269,7 @@
     "Novig": 227.5
    },
    "lean": "UNDER",
-   "gap": -0.7,
+   "gap": -0.8,
    "absences": [
     "Damian Lillard",
     "Jrue Holiday",
@@ -279,7 +277,7 @@
     "CJ McCollum",
     "Luguentz Dort"
    ],
-   "captured_at": "2026-12-12T23:40+00:00",
+   "captured_at": "2026-12-13T02:22+00:00",
    "first_seen": {
     "time": "2026-12-12T13:56+00:00",
     "market_total": 228.5,
@@ -294,5 +292,5 @@
    }
   }
  },
- "updated": "2026-12-12T23:40+00:00"
+ "updated": "2026-12-13T02:22+00:00"
 }
