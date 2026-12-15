@@ -8,21 +8,21 @@
    "proj_morning": 224.6,
    "proj_report": 222.0,
    "model_used": "v2 + injury report",
-   "market_total": 224.5,
+   "market_total": 223.5,
    "venue_main_totals": {
-    "Kalshi": 225.5,
-    "Novig": 224.5,
+    "Kalshi": 223.5,
+    "Novig": 223.5,
     "Polymarket US": 224.5
    },
    "lean": "UNDER",
-   "gap": -2.5,
+   "gap": -1.5,
    "absences": [
     "De'Aaron Fox",
     "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
-   "captured_at": "2026-12-15T14:26+00:00",
+   "captured_at": "2026-12-15T16:56+00:00",
    "first_seen": {
     "time": "2026-12-15T14:26+00:00",
     "market_total": 224.5,
@@ -43,14 +43,14 @@
    "proj_morning": 232.0,
    "proj_report": 232.2,
    "model_used": "v2 + injury report",
-   "market_total": 232.5,
+   "market_total": 234.5,
    "venue_main_totals": {
-    "Kalshi": 232.5,
-    "Novig": 232.5,
-    "Polymarket US": 232.5
+    "Kalshi": 234.5,
+    "Novig": 234.5,
+    "Polymarket US": 234.5
    },
    "lean": "UNDER",
-   "gap": -0.3,
+   "gap": -2.3,
    "absences": [
     "Toumani Camara",
     "Damian Lillard",
@@ -60,7 +60,7 @@
     "Cam Whitmore",
     "Bryce Hopkins"
    ],
-   "captured_at": "2026-12-15T14:26+00:00",
+   "captured_at": "2026-12-15T16:56+00:00",
    "first_seen": {
     "time": "2026-12-15T14:26+00:00",
     "market_total": 232.5,
@@ -75,5 +75,5 @@
    }
   }
  },
- "updated": "2026-12-15T14:26+00:00"
+ "updated": "2026-12-15T16:56+00:00"
 }
