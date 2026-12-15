@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-15",
+ "games": {
+  "401910115": {
+   "away": "San Antonio Spurs",
+   "home": "Cleveland Cavaliers",
+   "proj": 222.0,
+   "proj_morning": 224.6,
+   "proj_report": 222.0,
+   "model_used": "v2 + injury report",
+   "market_total": 224.5,
+   "venue_main_totals": {
+    "Kalshi": 225.5,
+    "Novig": 224.5,
+    "Polymarket US": 224.5
+   },
+   "lean": "UNDER",
+   "gap": -2.5,
+   "absences": [
+    "De'Aaron Fox",
+    "Dylan Harper",
+    "Keldon Johnson",
+    "Luke Kornet"
+   ],
+   "captured_at": "2026-12-15T14:26+00:00",
+   "first_seen": {
+    "time": "2026-12-15T14:26+00:00",
+    "market_total": 224.5,
+    "venue_main_totals": {
+     "Kalshi": 225.5,
+     "Novig": 224.5,
+     "Polymarket US": 224.5
+    },
+    "proj_morning": 224.6,
+    "lean": "OVER",
+    "gap": 0.1
+   }
+  },
+  "401910116": {
+   "away": "Denver Nuggets",
+   "home": "Portland Trail Blazers",
+   "proj": 232.2,
+   "proj_morning": 232.0,
+   "proj_report": 232.2,
+   "model_used": "v2 + injury report",
+   "market_total": 232.5,
+   "venue_main_totals": {
+    "Kalshi": 232.5,
+    "Novig": 232.5,
+    "Polymarket US": 232.5
+   },
+   "lean": "UNDER",
+   "gap": -0.3,
+   "absences": [
+    "Toumani Camara",
+    "Damian Lillard",
+    "Jrue Holiday",
+    "Shaedon Sharpe",
+    "Spencer Jones",
+    "Cam Whitmore",
+    "Bryce Hopkins"
+   ],
+   "captured_at": "2026-12-15T14:26+00:00",
+   "first_seen": {
+    "time": "2026-12-15T14:26+00:00",
+    "market_total": 232.5,
+    "venue_main_totals": {
+     "Kalshi": 232.5,
+     "Novig": 232.5,
+     "Polymarket US": 232.5
+    },
+    "proj_morning": 232.0,
+    "lean": "UNDER",
+    "gap": -0.5
+   }
+  }
+ },
+ "updated": "2026-12-15T14:26+00:00"
+}
