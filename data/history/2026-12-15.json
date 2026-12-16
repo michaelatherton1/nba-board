@@ -4,25 +4,26 @@
   "401910115": {
    "away": "San Antonio Spurs",
    "home": "Cleveland Cavaliers",
-   "proj": 222.0,
+   "proj": 221.6,
    "proj_morning": 224.6,
-   "proj_report": 222.0,
+   "proj_report": 221.6,
    "model_used": "v2 + injury report",
-   "market_total": 223.5,
+   "market_total": 222.5,
    "venue_main_totals": {
     "Kalshi": 223.5,
-    "Novig": 223.5,
-    "Polymarket US": 224.5
+    "Novig": 222.5,
+    "Polymarket US": 222.5
    },
    "lean": "UNDER",
-   "gap": -1.5,
+   "gap": -0.9,
    "absences": [
+    "Evan Mobley",
     "De'Aaron Fox",
     "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
-   "captured_at": "2026-12-15T16:56+00:00",
+   "captured_at": "2026-12-15T23:55+00:00",
    "first_seen": {
     "time": "2026-12-15T14:26+00:00",
     "market_total": 224.5,
@@ -60,7 +61,7 @@
     "Cam Whitmore",
     "Bryce Hopkins"
    ],
-   "captured_at": "2026-12-15T16:56+00:00",
+   "captured_at": "2026-12-15T23:55+00:00",
    "first_seen": {
     "time": "2026-12-15T14:26+00:00",
     "market_total": 232.5,
@@ -75,5 +76,5 @@
    }
   }
  },
- "updated": "2026-12-15T16:56+00:00"
+ "updated": "2026-12-15T23:55+00:00"
 }
