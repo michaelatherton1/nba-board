@@ -21,7 +21,7 @@
     "Jrue Holiday",
     "Shaedon Sharpe"
    ],
-   "captured_at": "2026-12-17T13:37+00:00",
+   "captured_at": "2026-12-17T15:58+00:00",
    "first_seen": {
     "time": "2026-12-17T13:37+00:00",
     "market_total": 227.5,
@@ -44,7 +44,7 @@
    "model_used": "v2 morning-of",
    "market_total": 225.5,
    "venue_main_totals": {
-    "Kalshi": 224.5,
+    "Kalshi": 226.5,
     "Polymarket US": 225.5,
     "Novig": 225.5
    },
@@ -54,7 +54,7 @@
     "Jaylen Brown",
     "Dean Wade"
    ],
-   "captured_at": "2026-12-17T13:37+00:00",
+   "captured_at": "2026-12-17T15:58+00:00",
    "first_seen": {
     "time": "2026-12-17T13:37+00:00",
     "market_total": 225.5,
@@ -90,7 +90,7 @@
     "Jalen Johnson",
     "CJ McCollum"
    ],
-   "captured_at": "2026-12-17T13:37+00:00",
+   "captured_at": "2026-12-17T15:58+00:00",
    "first_seen": {
     "time": "2026-12-17T13:37+00:00",
     "market_total": 233.5,
@@ -105,5 +105,5 @@
    }
   }
  },
- "updated": "2026-12-17T13:37+00:00"
+ "updated": "2026-12-17T15:58+00:00"
 }
