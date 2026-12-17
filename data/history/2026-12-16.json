@@ -444,9 +444,9 @@
   "401910129": {
    "away": "Los Angeles Lakers",
    "home": "Minnesota Timberwolves",
-   "proj": 224.3,
+   "proj": 225.6,
    "proj_morning": 222.3,
-   "proj_report": 224.3,
+   "proj_report": 225.6,
    "model_used": "v2 + injury report",
    "market_total": 223.5,
    "venue_main_totals": {
@@ -455,17 +455,15 @@
     "Novig": 223.5
    },
    "lean": "OVER",
-   "gap": 0.8,
+   "gap": 2.1,
    "absences": [
     "Anthony Edwards",
     "Terrence Shannon Jr.",
     "Donte DiVincenzo",
     "Bones Hyland",
-    "Joan Beringer",
-    "Jaylen Clark",
-    "Luka Doncic"
+    "Joan Beringer"
    ],
-   "captured_at": "2026-12-16T23:13+00:00",
+   "captured_at": "2026-12-17T01:37+00:00",
    "first_seen": {
     "time": "2026-12-16T13:33+00:00",
     "market_total": 225.5,
@@ -480,5 +478,5 @@
    }
   }
  },
- "updated": "2026-12-16T23:13+00:00"
+ "updated": "2026-12-17T01:37+00:00"
 }
