@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-17",
+ "games": {
+  "401910130": {
+   "away": "Portland Trail Blazers",
+   "home": "Indiana Pacers",
+   "proj": 229.4,
+   "proj_morning": 229.4,
+   "proj_report": 227.5,
+   "model_used": "v2 morning-of",
+   "market_total": 227.5,
+   "venue_main_totals": {
+    "Kalshi": 227.5,
+    "Polymarket US": 227.5,
+    "Novig": 227.5
+   },
+   "lean": "OVER",
+   "gap": 1.9,
+   "absences": [
+    "Damian Lillard",
+    "Jrue Holiday",
+    "Shaedon Sharpe"
+   ],
+   "captured_at": "2026-12-17T13:37+00:00",
+   "first_seen": {
+    "time": "2026-12-17T13:37+00:00",
+    "market_total": 227.5,
+    "venue_main_totals": {
+     "Kalshi": 227.5,
+     "Polymarket US": 227.5,
+     "Novig": 227.5
+    },
+    "proj_morning": 229.4,
+    "lean": "OVER",
+    "gap": 1.9
+   }
+  },
+  "401910131": {
+   "away": "Dallas Mavericks",
+   "home": "Philadelphia 76ers",
+   "proj": 227.2,
+   "proj_morning": 227.2,
+   "proj_report": 227.1,
+   "model_used": "v2 morning-of",
+   "market_total": 225.5,
+   "venue_main_totals": {
+    "Kalshi": 224.5,
+    "Polymarket US": 225.5,
+    "Novig": 225.5
+   },
+   "lean": "OVER",
+   "gap": 1.7,
+   "absences": [
+    "Jaylen Brown",
+    "Dean Wade"
+   ],
+   "captured_at": "2026-12-17T13:37+00:00",
+   "first_seen": {
+    "time": "2026-12-17T13:37+00:00",
+    "market_total": 225.5,
+    "venue_main_totals": {
+     "Kalshi": 224.5,
+     "Polymarket US": 225.5,
+     "Novig": 225.5
+    },
+    "proj_morning": 227.2,
+    "lean": "OVER",
+    "gap": 1.7
+   }
+  },
+  "401910132": {
+   "away": "Atlanta Hawks",
+   "home": "Denver Nuggets",
+   "proj": 234.7,
+   "proj_morning": 234.6,
+   "proj_report": 234.7,
+   "model_used": "v2 + injury report",
+   "market_total": 233.5,
+   "venue_main_totals": {
+    "Kalshi": 232.5,
+    "Novig": 233.5,
+    "Polymarket US": 233.5
+   },
+   "lean": "OVER",
+   "gap": 1.2,
+   "absences": [
+    "Spencer Jones",
+    "Cam Whitmore",
+    "Bryce Hopkins",
+    "Jalen Johnson",
+    "CJ McCollum"
+   ],
+   "captured_at": "2026-12-17T13:37+00:00",
+   "first_seen": {
+    "time": "2026-12-17T13:37+00:00",
+    "market_total": 233.5,
+    "venue_main_totals": {
+     "Kalshi": 232.5,
+     "Novig": 233.5,
+     "Polymarket US": 233.5
+    },
+    "proj_morning": 234.6,
+    "lean": "OVER",
+    "gap": 1.1
+   }
+  }
+ },
+ "updated": "2026-12-17T13:37+00:00"
+}
