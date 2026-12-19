@@ -38,24 +38,26 @@
   "401910146": {
    "away": "Orlando Magic",
    "home": "Atlanta Hawks",
-   "proj": 219.6,
+   "proj": 219.8,
    "proj_morning": 219.6,
-   "proj_report": 220.8,
-   "model_used": "v2 morning-of",
-   "market_total": 215.5,
+   "proj_report": 219.8,
+   "model_used": "v2 + injury report",
+   "market_total": 216.5,
    "venue_main_totals": {
     "Kalshi": 216.5,
-    "Polymarket US": 215.5,
-    "Novig": 215.5
+    "Polymarket US": 216.5,
+    "Novig": 216.5
    },
    "lean": "OVER",
-   "gap": 4.1,
+   "gap": 3.3,
    "absences": [
     "Jalen Johnson",
     "CJ McCollum",
-    "Aaron Wiggins"
+    "Aaron Wiggins",
+    "Paolo Banchero",
+    "Franz Wagner"
    ],
-   "captured_at": "2026-12-19T15:51+00:00",
+   "captured_at": "2026-12-19T23:09+00:00",
    "first_seen": {
     "time": "2026-12-19T13:18+00:00",
     "market_total": 216.5,
@@ -72,10 +74,10 @@
   "401910147": {
    "away": "Chicago Bulls",
    "home": "Dallas Mavericks",
-   "proj": 232.2,
+   "proj": 230.2,
    "proj_morning": 232.2,
-   "proj_report": 230.4,
-   "model_used": "v2 morning-of",
+   "proj_report": 230.2,
+   "model_used": "v2 + injury report",
    "market_total": 227.5,
    "venue_main_totals": {
     "Kalshi": 226.5,
@@ -83,13 +85,19 @@
     "Novig": 227.5
    },
    "lean": "OVER",
-   "gap": 4.7,
+   "gap": 2.7,
    "absences": [
     "Kyrie Irving",
     "P.J. Washington",
-    "Dereck Lively II"
+    "Dereck Lively II",
+    "Norman Powell",
+    "Caleb Wilson",
+    "Jalen Smith",
+    "Tre Jones",
+    "Noa Essengue",
+    "Jaylin Sellers"
    ],
-   "captured_at": "2026-12-19T15:51+00:00",
+   "captured_at": "2026-12-19T23:09+00:00",
    "first_seen": {
     "time": "2026-12-19T13:18+00:00",
     "market_total": 228.5,
@@ -106,26 +114,26 @@
   "401910148": {
    "away": "Los Angeles Lakers",
    "home": "Denver Nuggets",
-   "proj": 236.8,
+   "proj": 231.4,
    "proj_morning": 236.8,
-   "proj_report": 236.2,
-   "model_used": "v2 morning-of",
-   "market_total": 233.5,
+   "proj_report": 231.4,
+   "model_used": "v2 + injury report",
+   "market_total": 231.5,
    "venue_main_totals": {
-    "Kalshi": 233.5,
-    "Polymarket US": 233.5,
-    "Novig": 233.5
+    "Kalshi": 231.5,
+    "Polymarket US": 231.5,
+    "Novig": 231.5
    },
-   "lean": "OVER",
-   "gap": 3.3,
+   "lean": "UNDER",
+   "gap": -0.1,
    "absences": [
-    "Rui Hachimura",
-    "Derrick Jones Jr.",
-    "Kris Dunn",
     "Trevon Brazile",
-    "Cam Whitmore"
+    "Cam Whitmore",
+    "Bryce Hopkins",
+    "Luka Doncic",
+    "Matisse Thybulle"
    ],
-   "captured_at": "2026-12-19T15:51+00:00",
+   "captured_at": "2026-12-19T23:09+00:00",
    "first_seen": {
     "time": "2026-12-19T13:18+00:00",
     "market_total": 232.5,
@@ -140,5 +148,5 @@
    }
   }
  },
- "updated": "2026-12-19T15:51+00:00"
+ "updated": "2026-12-19T23:09+00:00"
 }
