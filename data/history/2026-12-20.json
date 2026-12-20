@@ -8,14 +8,14 @@
    "proj_morning": 225.7,
    "proj_report": 226.4,
    "model_used": "v2 + injury report",
-   "market_total": 224.5,
+   "market_total": 223.5,
    "venue_main_totals": {
     "Kalshi": 223.5,
-    "Polymarket US": 224.5,
-    "Novig": 224.5
+    "Polymarket US": 223.5,
+    "Novig": 223.5
    },
    "lean": "OVER",
-   "gap": 1.9,
+   "gap": 2.9,
    "absences": [
     "Nolan Traore",
     "Ben Saraf",
@@ -26,7 +26,7 @@
     "Tre Johnson",
     "Tristan Vukcevic"
    ],
-   "captured_at": "2026-12-20T13:23+00:00",
+   "captured_at": "2026-12-20T15:55+00:00",
    "first_seen": {
     "time": "2026-12-20T13:23+00:00",
     "market_total": 224.5,
@@ -63,7 +63,7 @@
     "Jamison Battle",
     "Steven Adams"
    ],
-   "captured_at": "2026-12-20T13:23+00:00",
+   "captured_at": "2026-12-20T15:55+00:00",
    "first_seen": {
     "time": "2026-12-20T13:23+00:00",
     "market_total": 223.5,
@@ -84,14 +84,14 @@
    "proj_morning": 223.5,
    "proj_report": 220.9,
    "model_used": "v2 + injury report",
-   "market_total": 220.5,
+   "market_total": 221.5,
    "venue_main_totals": {
     "Kalshi": 221.5,
-    "Novig": 220.5,
+    "Novig": 221.5,
     "Polymarket US": 221.5
    },
-   "lean": "OVER",
-   "gap": 0.4,
+   "lean": "UNDER",
+   "gap": -0.6,
    "absences": [
     "Cameron Boozer",
     "Ty Jerome",
@@ -101,7 +101,7 @@
     "Mark Williams",
     "Luke Kennard"
    ],
-   "captured_at": "2026-12-20T13:23+00:00",
+   "captured_at": "2026-12-20T15:55+00:00",
    "first_seen": {
     "time": "2026-12-20T13:23+00:00",
     "market_total": 220.5,
@@ -124,8 +124,8 @@
    "model_used": "v2 + injury report",
    "market_total": 233.5,
    "venue_main_totals": {
-    "Kalshi": 234.5,
-    "Polymarket US": 233.5,
+    "Kalshi": 232.5,
+    "Polymarket US": 232.5,
     "Novig": 233.5
    },
    "lean": "OVER",
@@ -134,7 +134,7 @@
     "Andrew Wiggins",
     "Keegan Murray"
    ],
-   "captured_at": "2026-12-20T13:23+00:00",
+   "captured_at": "2026-12-20T15:55+00:00",
    "first_seen": {
     "time": "2026-12-20T13:23+00:00",
     "market_total": 233.5,
@@ -155,19 +155,19 @@
    "proj_morning": 240.0,
    "proj_report": 237.7,
    "model_used": "v2 + injury report",
-   "market_total": 238.5,
+   "market_total": 237.5,
    "venue_main_totals": {
     "Kalshi": 237.5,
     "Polymarket US": 237.5,
-    "Novig": 238.5
+    "Novig": 237.5
    },
-   "lean": "UNDER",
-   "gap": -0.8,
+   "lean": "OVER",
+   "gap": 0.2,
    "absences": [
     "Darryn Peterson",
     "Josh Green"
    ],
-   "captured_at": "2026-12-20T13:23+00:00",
+   "captured_at": "2026-12-20T15:55+00:00",
    "first_seen": {
     "time": "2026-12-20T13:23+00:00",
     "market_total": 238.5,
@@ -206,7 +206,7 @@
     "Tobias Harris",
     "Keldon Johnson"
    ],
-   "captured_at": "2026-12-20T13:23+00:00",
+   "captured_at": "2026-12-20T15:55+00:00",
    "first_seen": {
     "time": "2026-12-20T13:23+00:00",
     "market_total": 225.5,
@@ -227,14 +227,14 @@
    "proj_morning": 225.7,
    "proj_report": 228.0,
    "model_used": "v2 morning-of",
-   "market_total": 224.5,
+   "market_total": 226.5,
    "venue_main_totals": {
-    "Kalshi": 224.5,
-    "Polymarket US": 224.5,
-    "Novig": 224.5
+    "Kalshi": 226.5,
+    "Polymarket US": 226.5,
+    "Novig": 226.5
    },
-   "lean": "OVER",
-   "gap": 1.2,
+   "lean": "UNDER",
+   "gap": -0.8,
    "absences": [
     "Chet Holmgren",
     "Ajay Mitchell",
@@ -243,7 +243,7 @@
     "Cason Wallace",
     "Jaylin Williams"
    ],
-   "captured_at": "2026-12-20T13:23+00:00",
+   "captured_at": "2026-12-20T15:55+00:00",
    "first_seen": {
     "time": "2026-12-20T13:23+00:00",
     "market_total": 224.5,
@@ -286,7 +286,7 @@
     "Kristaps Porzingis",
     "Gui Santos"
    ],
-   "captured_at": "2026-12-20T13:23+00:00",
+   "captured_at": "2026-12-20T15:55+00:00",
    "first_seen": {
     "time": "2026-12-20T13:23+00:00",
     "market_total": 232.5,
@@ -324,7 +324,7 @@
     "Taurean Prince",
     "Javonte Green"
    ],
-   "captured_at": "2026-12-20T13:23+00:00",
+   "captured_at": "2026-12-20T15:55+00:00",
    "first_seen": {
     "time": "2026-12-20T13:23+00:00",
     "market_total": 213.5,
@@ -366,7 +366,7 @@
     "Ben Sheppard",
     "Braden Smith"
    ],
-   "captured_at": "2026-12-20T13:23+00:00",
+   "captured_at": "2026-12-20T15:55+00:00",
    "first_seen": {
     "time": "2026-12-20T13:23+00:00",
     "market_total": 223.5,
@@ -381,5 +381,5 @@
    }
   }
  },
- "updated": "2026-12-20T13:23+00:00"
+ "updated": "2026-12-20T15:55+00:00"
 }
