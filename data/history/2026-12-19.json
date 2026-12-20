@@ -114,18 +114,18 @@
   "401910148": {
    "away": "Los Angeles Lakers",
    "home": "Denver Nuggets",
-   "proj": 231.4,
+   "proj": 233.3,
    "proj_morning": 236.8,
-   "proj_report": 231.4,
+   "proj_report": 233.3,
    "model_used": "v2 + injury report",
-   "market_total": 231.5,
+   "market_total": 233.5,
    "venue_main_totals": {
-    "Kalshi": 231.5,
-    "Polymarket US": 231.5,
-    "Novig": 231.5
+    "Kalshi": 233.5,
+    "Polymarket US": 232.5,
+    "Novig": 233.5
    },
    "lean": "UNDER",
-   "gap": -0.1,
+   "gap": -0.2,
    "absences": [
     "Trevon Brazile",
     "Cam Whitmore",
@@ -133,7 +133,7 @@
     "Luka Doncic",
     "Matisse Thybulle"
    ],
-   "captured_at": "2026-12-19T23:09+00:00",
+   "captured_at": "2026-12-20T01:29+00:00",
    "first_seen": {
     "time": "2026-12-19T13:18+00:00",
     "market_total": 232.5,
@@ -148,5 +148,5 @@
    }
   }
  },
- "updated": "2026-12-19T23:09+00:00"
+ "updated": "2026-12-20T01:29+00:00"
 }
