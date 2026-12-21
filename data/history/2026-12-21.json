@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-21",
+ "games": {
+  "401910159": {
+   "away": "Philadelphia 76ers",
+   "home": "Charlotte Hornets",
+   "proj": 214.7,
+   "proj_morning": 215.7,
+   "proj_report": 214.7,
+   "model_used": "v2 + injury report",
+   "market_total": 214.5,
+   "venue_main_totals": {
+    "Kalshi": 214.5,
+    "Novig": 214.5,
+    "Polymarket US": 213.5
+   },
+   "lean": "OVER",
+   "gap": 0.2,
+   "absences": [
+    "Kon Knueppel",
+    "Michael Ajayi",
+    "Joel Embiid",
+    "Rayan Rupert"
+   ],
+   "captured_at": "2026-12-21T13:38+00:00",
+   "first_seen": {
+    "time": "2026-12-21T13:38+00:00",
+    "market_total": 214.5,
+    "venue_main_totals": {
+     "Kalshi": 214.5,
+     "Novig": 214.5,
+     "Polymarket US": 213.5
+    },
+    "proj_morning": 215.7,
+    "lean": "OVER",
+    "gap": 1.2
+   }
+  },
+  "401910160": {
+   "away": "New York Knicks",
+   "home": "Cleveland Cavaliers",
+   "proj": 221.9,
+   "proj_morning": 221.9,
+   "proj_report": 215.3,
+   "model_used": "v2 morning-of",
+   "market_total": 219.5,
+   "venue_main_totals": {
+    "Kalshi": 219.5,
+    "Polymarket US": 219.5,
+    "Novig": 219.5
+   },
+   "lean": "OVER",
+   "gap": 2.4,
+   "absences": [
+    "Jalen Brunson",
+    "Landry Shamet",
+    "Miles McBride"
+   ],
+   "captured_at": "2026-12-21T13:38+00:00",
+   "first_seen": {
+    "time": "2026-12-21T13:38+00:00",
+    "market_total": 219.5,
+    "venue_main_totals": {
+     "Kalshi": 219.5,
+     "Polymarket US": 219.5,
+     "Novig": 219.5
+    },
+    "proj_morning": 221.9,
+    "lean": "OVER",
+    "gap": 2.4
+   }
+  },
+  "401910161": {
+   "away": "Sacramento Kings",
+   "home": "Orlando Magic",
+   "proj": 215.7,
+   "proj_morning": 215.7,
+   "proj_report": 218.0,
+   "model_used": "v2 morning-of",
+   "market_total": 216.5,
+   "venue_main_totals": {
+    "Kalshi": 216.5,
+    "Polymarket US": 216.5,
+    "Novig": 216.5
+   },
+   "lean": "UNDER",
+   "gap": -0.8,
+   "absences": [
+    "Paolo Banchero",
+    "Franz Wagner",
+    "Goga Bitadze"
+   ],
+   "captured_at": "2026-12-21T13:38+00:00",
+   "first_seen": {
+    "time": "2026-12-21T13:38+00:00",
+    "market_total": 216.5,
+    "venue_main_totals": {
+     "Kalshi": 216.5,
+     "Polymarket US": 216.5,
+     "Novig": 216.5
+    },
+    "proj_morning": 215.7,
+    "lean": "UNDER",
+    "gap": -0.8
+   }
+  },
+  "401910162": {
+   "away": "Portland Trail Blazers",
+   "home": "Brooklyn Nets",
+   "proj": 220.8,
+   "proj_morning": 220.8,
+   "proj_report": 221.6,
+   "model_used": "v2 morning-of",
+   "market_total": 221.5,
+   "venue_main_totals": {
+    "Kalshi": 221.5,
+    "Polymarket US": 221.5,
+    "Novig": 221.5
+   },
+   "lean": "UNDER",
+   "gap": -0.7,
+   "absences": [
+    "Damian Lillard",
+    "Jrue Holiday",
+    "Shaedon Sharpe"
+   ],
+   "captured_at": "2026-12-21T13:38+00:00",
+   "first_seen": {
+    "time": "2026-12-21T13:38+00:00",
+    "market_total": 221.5,
+    "venue_main_totals": {
+     "Kalshi": 221.5,
+     "Polymarket US": 221.5,
+     "Novig": 221.5
+    },
+    "proj_morning": 220.8,
+    "lean": "UNDER",
+    "gap": -0.7
+   }
+  },
+  "401910163": {
+   "away": "Chicago Bulls",
+   "home": "Miami Heat",
+   "proj": 238.6,
+   "proj_morning": 238.6,
+   "proj_report": 239.3,
+   "model_used": "v2 morning-of",
+   "market_total": 235.5,
+   "venue_main_totals": {
+    "Kalshi": 234.5,
+    "Novig": 235.5,
+    "Polymarket US": 235.5
+   },
+   "lean": "OVER",
+   "gap": 3.1,
+   "absences": [
+    "Caleb Wilson",
+    "Jalen Smith",
+    "Noa Essengue",
+    "Jaylin Sellers"
+   ],
+   "captured_at": "2026-12-21T13:38+00:00",
+   "first_seen": {
+    "time": "2026-12-21T13:38+00:00",
+    "market_total": 235.5,
+    "venue_main_totals": {
+     "Kalshi": 234.5,
+     "Novig": 235.5,
+     "Polymarket US": 235.5
+    },
+    "proj_morning": 238.6,
+    "lean": "OVER",
+    "gap": 3.1
+   }
+  },
+  "401910164": {
+   "away": "Phoenix Suns",
+   "home": "Minnesota Timberwolves",
+   "proj": 223.0,
+   "proj_morning": 223.0,
+   "proj_report": 224.2,
+   "model_used": "v2 morning-of",
+   "market_total": 222.5,
+   "venue_main_totals": {
+    "Kalshi": 222.5,
+    "Polymarket US": 222.5,
+    "Novig": 222.5
+   },
+   "lean": "OVER",
+   "gap": 0.5,
+   "absences": [
+    "Anthony Edwards",
+    "Terrence Shannon Jr.",
+    "Donte DiVincenzo",
+    "Bones Hyland",
+    "Joan Beringer"
+   ],
+   "captured_at": "2026-12-21T13:38+00:00",
+   "first_seen": {
+    "time": "2026-12-21T13:38+00:00",
+    "market_total": 222.5,
+    "venue_main_totals": {
+     "Kalshi": 222.5,
+     "Polymarket US": 222.5,
+     "Novig": 222.5
+    },
+    "proj_morning": 223.0,
+    "lean": "OVER",
+    "gap": 0.5
+   }
+  },
+  "401910165": {
+   "away": "Memphis Grizzlies",
+   "home": "New Orleans Pelicans",
+   "proj": 225.4,
+   "proj_morning": 225.4,
+   "proj_report": 225.9,
+   "model_used": "v2 morning-of",
+   "market_total": 226.5,
+   "venue_main_totals": {
+    "Kalshi": 226.5,
+    "Polymarket US": 226.5,
+    "Novig": 226.5
+   },
+   "lean": "UNDER",
+   "gap": -1.1,
+   "absences": [],
+   "captured_at": "2026-12-21T13:38+00:00",
+   "first_seen": {
+    "time": "2026-12-21T13:38+00:00",
+    "market_total": 226.5,
+    "venue_main_totals": {
+     "Kalshi": 226.5,
+     "Polymarket US": 226.5,
+     "Novig": 226.5
+    },
+    "proj_morning": 225.4,
+    "lean": "UNDER",
+    "gap": -1.1
+   }
+  },
+  "401910166": {
+   "away": "Milwaukee Bucks",
+   "home": "San Antonio Spurs",
+   "proj": 224.2,
+   "proj_morning": 224.2,
+   "proj_report": 224.1,
+   "model_used": "v2 morning-of",
+   "market_total": 223.5,
+   "venue_main_totals": {
+    "Kalshi": 222.5,
+    "Polymarket US": 223.5,
+    "Novig": 223.5
+   },
+   "lean": "OVER",
+   "gap": 0.7,
+   "absences": [],
+   "captured_at": "2026-12-21T13:38+00:00",
+   "first_seen": {
+    "time": "2026-12-21T13:38+00:00",
+    "market_total": 223.5,
+    "venue_main_totals": {
+     "Kalshi": 222.5,
+     "Polymarket US": 223.5,
+     "Novig": 223.5
+    },
+    "proj_morning": 224.2,
+    "lean": "OVER",
+    "gap": 0.7
+   }
+  },
+  "401910167": {
+   "away": "Indiana Pacers",
+   "home": "Los Angeles Lakers",
+   "proj": 228.6,
+   "proj_morning": 228.6,
+   "proj_report": 229.1,
+   "model_used": "v2 morning-of",
+   "market_total": 229.5,
+   "venue_main_totals": {
+    "Kalshi": 229.5,
+    "Polymarket US": 229.5,
+    "Novig": 229.5
+   },
+   "lean": "UNDER",
+   "gap": -0.9,
+   "absences": [
+    "Matisse Thybulle"
+   ],
+   "captured_at": "2026-12-21T13:38+00:00",
+   "first_seen": {
+    "time": "2026-12-21T13:38+00:00",
+    "market_total": 229.5,
+    "venue_main_totals": {
+     "Kalshi": 229.5,
+     "Polymarket US": 229.5,
+     "Novig": 229.5
+    },
+    "proj_morning": 228.6,
+    "lean": "UNDER",
+    "gap": -0.9
+   }
+  },
+  "401910168": {
+   "away": "Denver Nuggets",
+   "home": "LA Clippers",
+   "proj": 227.7,
+   "proj_morning": 227.7,
+   "proj_report": 229.2,
+   "model_used": "v2 morning-of",
+   "market_total": 230.5,
+   "venue_main_totals": {
+    "Kalshi": 231.5,
+    "Polymarket US": 230.5,
+    "Novig": 230.5
+   },
+   "lean": "UNDER",
+   "gap": -2.8,
+   "absences": [
+    "Trevon Brazile",
+    "Cam Whitmore",
+    "Bryce Hopkins"
+   ],
+   "captured_at": "2026-12-21T13:38+00:00",
+   "first_seen": {
+    "time": "2026-12-21T13:38+00:00",
+    "market_total": 230.5,
+    "venue_main_totals": {
+     "Kalshi": 231.5,
+     "Polymarket US": 230.5,
+     "Novig": 230.5
+    },
+    "proj_morning": 227.7,
+    "lean": "UNDER",
+    "gap": -2.8
+   }
+  }
+ },
+ "updated": "2026-12-21T13:38+00:00"
+}
