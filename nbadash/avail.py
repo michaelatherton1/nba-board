@@ -56,12 +56,8 @@ def _bucket(k: int) -> int:
 def download(data_dir: Path, first: int, last: int) -> None:
     data_dir.mkdir(parents=True, exist_ok=True)
     for y in range(first, last + 1):
-        p = data_dir / f"player_box_{y}.parquet"
-        if p.exists() and y != last:
-            continue
-        r = requests.get(PLAYER_URL.format(y=y), timeout=120)
-        r.raise_for_status()
-        p.write_bytes(r.content)
+        from .net import fetch
+        fetch(PLAYER_URL.format(y=y), data_dir / f"player_box_{y}.parquet", force=(y == last))
 
 
 def load_players(data_dir: Path, games: pd.DataFrame, first: int, last: int) -> pd.DataFrame:
@@ -107,6 +103,10 @@ class Avail:
         self.tn: dict = {}
         self.lg = np.zeros(len(STATS))
         self.cnt = np.ones((len(KBUCKETS), 2))
+        # league-wide accumulators are updated here game by game and made visible only when the day
+        # changes, so a late game's features never see an earlier result from the same day
+        self._lg_next = np.zeros(len(STATS))
+        self._cnt_next = np.ones((len(KBUCKETS), 2))
         self.names: dict = {}             # athlete_id -> name (for the dashboard)
         self.team_of: dict = {}           # athlete_id -> last team
         self._v: dict = {}
@@ -187,7 +187,11 @@ class Avail:
         for pid, nm in zip(players.athlete_id.values, players.athlete_display_name.values):
             self.names[pid] = nm
         rows = []
+        day = None
         for r in base.itertuples(index=False):
+            if r.game_date != day:
+                day = r.game_date
+                self._sync()
             row = {"game_id": r.game_id}
             self._v.clear()
             gl = {}
@@ -212,7 +216,13 @@ class Avail:
                         row[f"{side}_{k}_{tag}"] = (f or {}).get(k, 0.0)
             rows.append(row)
             self._update(r, gl)
+        self._sync()
         return pd.DataFrame(rows)
+
+    def _sync(self) -> None:
+        self.lg[:] = self._lg_next
+        self.cnt[:] = self._cnt_next
+        self._v.clear()
 
     def _update(self, r, gl) -> None:
         T = 48.0 + 5.0 * (r.periods - 4)
@@ -233,7 +243,7 @@ class Avail:
             pset = set(pids[played])
             for pid, k in la.items():
                 if self.role.get(pid, ROLE_PRIOR) >= ROT:
-                    self.cnt[_bucket(k), int(pid in pset)] += 1
+                    self._cnt_next[_bucket(k), int(pid in pset)] += 1
             listed = set(pids)
             newla = {}
             for pid in set(la) | listed:
@@ -263,7 +273,7 @@ class Avail:
                 vec = np.array([m, row_.pts, row_.gs, row_.usg, row_.dfn, row_.pm,
                                 margin - row_.pm, max(T - m, 0.0)] + [getattr(row_, c) for c in COMP])
                 s += vec
-                self.lg[:] = self.lg * 0.9995 + vec
+                self._lg_next[:] = self._lg_next * 0.9995 + vec
                 self.nplay[pid] += 1
                 ar = max(0.15, 1.0 / (self.nplay[pid] + 1))
                 base_r = self.role.get(pid, ROLE_PRIOR)

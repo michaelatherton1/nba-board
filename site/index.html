@@ -146,6 +146,7 @@ async function load() {
   const r = await fetch("data/latest.json?t=" + Date.now());
   const d = await r.json();
   $("stamp").textContent = `Updated ${d.generated_ct} · stats through ${d.data_through} games · league avg ${f1(d.league.avg_total)} pts/game`;
+  $("stamp").insertAdjacentHTML("afterend", d.model_warning ? `<div class="flag" id="model-warning">${esc(d.model_warning)}</div>` : "");
 
   const vs = Object.entries(d.venues || {});
   $("venues").innerHTML = vs.length ? vs.map(([n, v]) =>
@@ -258,6 +259,7 @@ function renderGames(d) {
         ${mv ? `<span>Gap <b>${sgn(mv.gap)}</b></span><span class="lean-${esc(mv.lean)}">Lean ${esc(mv.lean)} · ${pct(mv.p_lean)}</span>
           ${mv.best_price ? `<span class="sub">best ${esc(mv.lean.toLowerCase())} ${cents(mv.best_price.eff)} on ${esc(mv.best_price.venue)} · EV ${pct(mv.ev)}</span>` : ""}` : '<span class="sub">no market line matched yet</span>'}
       </div>
+      ${g.margin != null ? `<div class="row" style="margin-top:4px"><span>Projected winner <b>${esc(g.margin >= 0 ? g.home_short : g.away_short)}</b> by ${f1(Math.abs(g.margin))}</span><span>Win chance <b>${pct(g.margin >= 0 ? g.p_home : 1 - g.p_home, 0)}</b></span></div>` : ""}
       <div class="sub" style="margin-top:4px">Model: ${esc(g.model_used || "v1")}${g.proj_v1 != null ? ` · old model ${f1(g.proj_v1)}` : ""}${(g.absences_a.length || g.absences_h.length) ? " · " + [...g.absences_a.map(a => `${esc(g.away_abbr)} ${esc(a.name)} (${esc(a.status)})`), ...g.absences_h.map(a => `${esc(g.home_abbr)} ${esc(a.name)} (${esc(a.status)})`)].join(", ") : ""}</div>
       ${g.first_seen && g.first_seen.gap != null && Math.abs(g.first_seen.gap) >= 6 ? `<div class="flag">Opening-line test: morning model ${f1(g.first_seen.proj_morning)} vs first line seen ${f1(g.first_seen.market_total)} (${esc(g.first_seen.time.slice(11,16))} UTC) → ${esc(g.first_seen.lean)} ${sgn(g.first_seen.gap)}. Forward test only: judge it by whether the line moves toward the model.</div>` : ""}
       <div class="sub" style="margin-top:4px">Exp. pace ${f1(g.exp_pace)} · ${esc(g.away_abbr)} ${f1(g.exp_ortg_a)} / ${esc(g.home_abbr)} ${f1(g.exp_ortg_h)} pts per 100 · ${esc(g.away_abbr)} ${rest(g.a_rest, g.a_b2b)}, ${esc(g.home_abbr)} ${rest(g.h_rest, g.h_b2b)}</div>

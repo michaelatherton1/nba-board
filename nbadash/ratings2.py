@@ -56,9 +56,13 @@ def league_track(g: pd.DataFrame, so: dict) -> tuple[pd.DataFrame, dict]:
     HC[is_pace] = 0.0
     lg = np.zeros((len(g), len(stats)))
     hc = np.zeros((len(g), len(stats)))
+    days = pd.to_datetime(g.game_date).values
+    Ld, HCd = L, HC
     for i in range(len(g)):
+        if i == 0 or days[i] != days[i - 1]:     # frozen at the start of each day (no same-day results)
+            Ld, HCd = L.copy(), HC.copy()
         f = 0.0 if neutral[i] else 1.0
-        lg[i], hc[i] = L, HC * f
+        lg[i], hc[i] = Ld, HCd * f
         yy = np.where(np.isnan(yh[i]) | np.isnan(ya[i]), L, (yh[i] + ya[i]) / 2)
         L = L + ALPHA_LEAGUE * (yy - L)
         if not neutral[i]:
@@ -180,6 +184,8 @@ def comp(r: pd.DataFrame) -> pd.DataFrame:
         os_[s] = e["ortg"]
     f["st_c"] = pace * (oc["h"] + oc["a"]) / 100
     f["st_s"] = pace * (os_["h"] + os_["a"]) / 100
+    f["sm_c"] = pace * (oc["h"] - oc["a"]) / 100      # margin versions (home minus away), for the margin model
+    f["sm_s"] = pace * (os_["h"] - os_["a"]) / 100
     return f
 
 

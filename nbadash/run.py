@@ -118,13 +118,14 @@ def main() -> None:
 
     # model v2 (component ratings + arena effect + player availability); falls back to v1 on any failure
     from . import injuries, v2
-    mv2, v2_ok = v2.ModelV2(data_dir, season), False
+    mv2, v2_ok, v2_err = v2.ModelV2(data_dir, season), False, None
     try:
         dv2 = mv2.build(games, rated)
         rated = rated.merge(dv2[["game_id", "proj_v2"]], on="game_id", how="left")
         rated["proj"] = rated["proj_v2"].fillna(rated["proj"])
         v2_ok = True
-    except Exception as e:  # keep the board running on v1
+    except Exception as e:  # keep the board running on v1, but say so on the board and in the snapshot
+        v2_err = f"model v2 failed, board fell back to v1: {type(e).__name__}: {e}"[:400]
         log.exception("model v2 failed, using v1: %s", e)
 
     inj = pd.DataFrame(columns=injuries.COLS)
@@ -147,10 +148,14 @@ def main() -> None:
         slate_df["proj_v1"] = model.predict(m, slate_df)
         slate_df["proj"] = slate_df["proj_v1"]
         slate_df["model_used"] = "v1"
+        from . import margin as MG
+        slate_df["margin"], slate_df["p_home"] = MG.ratings_only(slate_df)   # replaced by model v2 below
+        slate_df["margin_morning"], slate_df["p_home_morning"] = slate_df["margin"], slate_df["p_home"]
         if v2_ok:
             try:
                 slate_df = mv2.project(slate_df, inj, status_p)
             except Exception as e:
+                v2_err = f"model v2 projection failed, board fell back to v1: {type(e).__name__}: {e}"[:400]
                 log.exception("model v2 projection failed, using v1: %s", e)
         slate_df = slate_df.sort_values("tip")
     slate = []
@@ -165,6 +170,8 @@ def main() -> None:
             h_rest=int(r.h_rest), a_rest=int(r.a_rest), h_b2b=bool(r.h_b2b), a_b2b=bool(r.a_b2b),
             proj_v1=_r(getattr(r, "proj_v1", None)), proj_morning=_r(getattr(r, "proj_morning", None)),
             proj_report=_r(getattr(r, "proj_report", None)), model_used=getattr(r, "model_used", "v1"),
+            margin=_r(getattr(r, "margin", None)), p_home=_r(getattr(r, "p_home", None), 3),
+            margin_morning=_r(getattr(r, "margin_morning", None)), p_home_morning=_r(getattr(r, "p_home_morning", None), 3),
             absences_h=getattr(r, "absences_h", None) or [], absences_a=getattr(r, "absences_a", None) or []))
     games_by_id = {g["game_id"]: g for g in slate}
     for g in slate:
@@ -254,9 +261,13 @@ def main() -> None:
         prev = snap["games"].get(key)
         if g["started"] and prev:
             continue    # don't overwrite pre-game numbers with in-game ones
+        if prev and g["model_used"] == "v1" and prev.get("model_used", "v1") != "v1":
+            continue    # a v1 fallback never replaces a v2 projection already saved for the day
         entry = dict(
             away=g["away"], home=g["home"], proj=g["proj"], proj_morning=g["proj_morning"],
             proj_report=g["proj_report"], model_used=g["model_used"], market_total=g["market_total"],
+            margin=g["margin"], p_home=g["p_home"], margin_morning=g["margin_morning"],
+            p_home_morning=g["p_home_morning"],
             venue_main_totals=g["lines"]["venue_main_totals"],
             lean=(g["model_vs_market"] or {}).get("lean"), gap=(g["model_vs_market"] or {}).get("gap"),
             absences=[a["name"] for a in g["absences_h"] + g["absences_a"]],
@@ -273,6 +284,8 @@ def main() -> None:
         snap["games"][key] = entry
         g["first_seen"] = first
     snap["updated"] = now.isoformat(timespec="minutes")
+    if v2_err:
+        snap.setdefault("model_errors", []).append(dict(time=now.isoformat(timespec="minutes"), error=v2_err))
     snap_path.write_text(json.dumps(snap, indent=1))
 
     # ---------------- yesterday ----------------
@@ -357,7 +370,7 @@ def main() -> None:
         generated_ct=now.astimezone(CT).strftime("%a %b %-d, %-I:%M %p CT"),
         today=str(today), data_through=str(games.game_date.max()),
         league=dict(pace=_r(L["pace"]), ortg=_r(L["ortg"]), avg_total=_r(L["pace"] * 2 * L["ortg"] / 100)),
-        calibration=cal, venues=venue_status, games=slate, arbs=arb_list,
+        calibration=cal, venues=venue_status, games=slate, arbs=arb_list, model_warning=v2_err,
         yesterday=dict(date=str(yday), games=yesterday), track_record=track, team_ratings=tr)
     (out_dir / "latest.json").write_text(json.dumps(clean(payload), allow_nan=False))
     log.info("wrote %s: %d games, %d arbs, %d yesterday", out_dir / "latest.json", len(slate), len(arb_list), len(yesterday))

@@ -25,6 +25,7 @@ from sklearn.preprocessing import StandardScaler
 
 from . import avail as AV
 from . import injuries_live as IL
+from . import margin as MG
 from . import model as M
 from . import ratings2 as R2
 
@@ -64,6 +65,8 @@ class ModelV2:
         self.m_morning = _fit(train, F_MORNING)
         self.m_report = _fit(train, F_REPORT)
         d["proj_v2"] = d.struct_total + self.m_morning.predict(d[F_MORNING].fillna(0.0))
+        self.mm = MG.MarginModel().fit(train)
+        d["margin_v2"], d["p_home_v2"] = self.mm.predict(d, "morning")
         return d
 
     def project(self, slate_df: pd.DataFrame, injuries: pd.DataFrame | None,
@@ -113,6 +116,10 @@ class ModelV2:
         u["proj_report"] = u.struct_total + self.m_report.predict(u[F_REPORT].fillna(0.0))
         u["proj"] = np.where(u.report_covered, u.proj_report, u.proj_morning)
         u["model_used"] = np.where(u.report_covered, "v2 + injury report", "v2 morning-of")
+        u["margin_morning"], u["p_home_morning"] = self.mm.predict(u, "morning")
+        u["margin_report"], u["p_home_report"] = self.mm.predict(u, "report")
+        u["margin"] = np.where(u.report_covered, u.margin_report, u.margin_morning)
+        u["p_home"] = np.where(u.report_covered, u.p_home_report, u.p_home_morning)
         return u
 
     def _report_probs(self, team: str, inj: pd.DataFrame | None, sp: dict, feed_ok: bool = True):

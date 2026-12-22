@@ -60,11 +60,8 @@ def current_season(today: date) -> int:
 
 
 def _download(url: str, dest: Path, force: bool) -> None:
-    if dest.exists() and not force:
-        return
-    r = requests.get(url, timeout=120)
-    r.raise_for_status()
-    dest.write_bytes(r.content)
+    from .net import fetch
+    fetch(url, dest, force)
 
 
 def download(data_dir: Path, today: date) -> None:
@@ -161,19 +158,24 @@ def build_ratings(g: pd.DataFrame, p: dict = RATING_PARAMS):
 
     rows = []
     aL = p["alpha_league"]
+    day, Ld = None, dict(L)
     for r in g.itertuples(index=False):
+        # League averages are frozen at the start of each day, so a late game never sees an earlier
+        # game's result from the same day (no team plays twice in a day, so team ratings are already safe).
+        if r.game_date != day:
+            day, Ld = r.game_date, dict(L)
         H, A = team(r.home, r.season), team(r.away, r.season)
         neutral = bool(r.neutral_site)
-        hca = 0.0 if neutral else L["hca"]
-        rows.append(dict(lg_ortg=L["ortg"], lg_pace=L["pace"], lg_hca=hca,
+        hca = 0.0 if neutral else Ld["hca"]
+        rows.append(dict(lg_ortg=Ld["ortg"], lg_pace=Ld["pace"], lg_hca=hca,
                          h_off=H["off"], h_def=H["de"], h_pace=H["pace"],
                          a_off=A["off"], a_def=A["de"], a_pace=A["pace"],
                          h_off_f=H["off_f"], h_def_f=H["de_f"], h_pace_f=H["pace_f"],
                          a_off_f=A["off_f"], a_def_f=A["de_f"], a_pace_f=A["pace_f"],
                          h_n=H["n"], a_n=A["n"]))
-        oh = r.obs_ortg_h - L["ortg"] - hca / 2
-        oa = r.obs_ortg_a - L["ortg"] + hca / 2
-        pc = r.obs_pace - L["pace"]
+        oh = r.obs_ortg_h - Ld["ortg"] - hca / 2
+        oa = r.obs_ortg_a - Ld["ortg"] + hca / 2
+        pc = r.obs_pace - Ld["pace"]
         obs = {("H", "off"): oh - A["de"], ("A", "de"): oh - H["off"],
                ("A", "off"): oa - H["de"], ("H", "de"): oa - A["off"],
                ("H", "pace"): pc - A["pace"], ("A", "pace"): pc - H["pace"]}
