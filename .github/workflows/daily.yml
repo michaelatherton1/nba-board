@@ -44,6 +44,7 @@ jobs:
         run: |
           PYTHONPATH=. python tests/test_venues.py
           python tests/test_injuries_live.py
+          python tests/test_bpi_benchmark.py
 
       - name: Build today's board
         run: python -m nbadash.run

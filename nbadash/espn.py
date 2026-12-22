@@ -123,3 +123,36 @@ def _parse_summary(gid: int, s: dict) -> dict | None:
     except (KeyError, IndexError, TypeError, ValueError) as e:
         log.warning("ESPN summary %s unparseable: %s", gid, e)
         return None
+
+
+def parse_predictor(summ: dict) -> float | None:
+    """ESPN's pre-game Matchup Predictor (BPI) chance that the HOME team wins, 0-1, or None if absent.
+    Checked against the home competitor's id so a swapped block can't flip the sides."""
+    pr = summ.get("predictor") or {}
+    comps = ((summ.get("header") or {}).get("competitions") or [{}])[0].get("competitors") or []
+    home_id = next((str((c.get("team") or {}).get("id", c.get("id"))) for c in comps if c.get("homeAway") == "home"), None)
+    for side, flip in (("homeTeam", False), ("awayTeam", True)):
+        t = pr.get(side) or {}
+        v = _num(t.get("gameProjection"))
+        if v != v or not (0 <= v <= 100):
+            continue
+        tid = str(t.get("id")) if t.get("id") is not None else None
+        is_home = (side == "homeTeam") if (home_id is None or tid is None) else (tid == home_id)
+        return round(v / 100 if is_home else 1 - v / 100, 4)
+    return None
+
+
+def bpi_pregame(game_ids: list[int]) -> dict[int, float]:
+    """ESPN BPI pre-game home win chance for games that haven't started. An outside benchmark only:
+    never an input to our model. Failures are logged and skipped."""
+    out = {}
+    for gid in game_ids:
+        try:
+            p = parse_predictor(_get("summary", event=gid))
+        except Exception as e:
+            log.warning("ESPN predictor %s failed: %s", gid, e)
+            continue
+        if p is not None:
+            out[int(gid)] = p
+    log.info("ESPN BPI pre-game chances: %d of %d games", len(out), len(game_ids))
+    return out

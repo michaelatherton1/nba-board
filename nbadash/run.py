@@ -25,6 +25,15 @@ ET = ZoneInfo("America/New_York")
 CT = ZoneInfo("America/Chicago")
 
 
+def _bench(hist_dir, games):
+    try:
+        from . import benchmark
+        return benchmark.score(hist_dir, games)
+    except Exception as e:
+        log.warning("benchmark scoring skipped: %s", e)
+        return None
+
+
 def _r(x, n=1):
     if x is None:
         return None
@@ -173,6 +182,13 @@ def main() -> None:
             margin=_r(getattr(r, "margin", None)), p_home=_r(getattr(r, "p_home", None), 3),
             margin_morning=_r(getattr(r, "margin_morning", None)), p_home_morning=_r(getattr(r, "p_home_morning", None), 3),
             absences_h=getattr(r, "absences_h", None) or [], absences_a=getattr(r, "absences_a", None) or []))
+    if not args.no_espn and slate:
+        try:   # outside benchmark only (ESPN BPI); never an input
+            bpi = espn.bpi_pregame([g["game_id"] for g in slate if not g["started"]])
+            for g in slate:
+                g["bpi_p_home"] = bpi.get(g["game_id"])
+        except Exception as e:
+            log.warning("ESPN BPI benchmark skipped: %s", e)
     games_by_id = {g["game_id"]: g for g in slate}
     for g in slate:
         log.info("slate %s %s@%s v1=%s v2=%s used=%s out/q=%s", g["date"], g["away_abbr"], g["home_abbr"], g["proj_v1"],
@@ -268,6 +284,7 @@ def main() -> None:
             proj_report=g["proj_report"], model_used=g["model_used"], market_total=g["market_total"],
             margin=g["margin"], p_home=g["p_home"], margin_morning=g["margin_morning"],
             p_home_morning=g["p_home_morning"],
+            bpi_p_home=g.get("bpi_p_home") if g.get("bpi_p_home") is not None else (prev or {}).get("bpi_p_home"),
             venue_main_totals=g["lines"]["venue_main_totals"],
             lean=(g["model_vs_market"] or {}).get("lean"), gap=(g["model_vs_market"] or {}).get("gap"),
             absences=[a["name"] for a in g["absences_h"] + g["absences_a"]],
@@ -371,6 +388,7 @@ def main() -> None:
         today=str(today), data_through=str(games.game_date.max()),
         league=dict(pace=_r(L["pace"]), ortg=_r(L["ortg"]), avg_total=_r(L["pace"] * 2 * L["ortg"] / 100)),
         calibration=cal, venues=venue_status, games=slate, arbs=arb_list, model_warning=v2_err,
+        benchmark=_bench(hist_dir, games),
         yesterday=dict(date=str(yday), games=yesterday), track_record=track, team_ratings=tr)
     (out_dir / "latest.json").write_text(json.dumps(clean(payload), allow_nan=False))
     log.info("wrote %s: %d games, %d arbs, %d yesterday", out_dir / "latest.json", len(slate), len(arb_list), len(yesterday))

@@ -147,6 +147,8 @@ async function load() {
   const d = await r.json();
   $("stamp").textContent = `Updated ${d.generated_ct} · stats through ${d.data_through} games · league avg ${f1(d.league.avg_total)} pts/game`;
   $("stamp").insertAdjacentHTML("afterend", d.model_warning ? `<div class="flag" id="model-warning">${esc(d.model_warning)}</div>` : "");
+  const bm = d.benchmark;
+  if (bm && bm.games) $("stamp").insertAdjacentHTML("afterend", `<div class="sub" id="benchmark">Win chances vs ESPN BPI since ${esc(bm.since)} (${bm.games} games): Brier ${bm.brier_model} vs ${bm.brier_bpi} (lower is better) · winners ${bm.winners_model}% vs ${bm.winners_bpi}%</div>`);
 
   const vs = Object.entries(d.venues || {});
   $("venues").innerHTML = vs.length ? vs.map(([n, v]) =>
