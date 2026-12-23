@@ -91,23 +91,23 @@
   "401910171": {
    "away": "Dallas Mavericks",
    "home": "Golden State Warriors",
-   "proj": 226.0,
+   "proj": 225.8,
    "proj_morning": 228.5,
-   "proj_report": 226.0,
+   "proj_report": 225.8,
    "model_used": "v2 + injury report",
    "market_total": 221.5,
-   "margin": -1.4,
-   "p_home": 0.458,
+   "margin": -1.2,
+   "p_home": 0.463,
    "margin_morning": 0.6,
    "p_home_morning": 0.517,
-   "bpi_p_home": 0.515,
+   "bpi_p_home": 0.466,
    "venue_main_totals": {
     "Kalshi": 221.5,
     "Polymarket US": 221.5,
     "Novig": 221.5
    },
    "lean": "OVER",
-   "gap": 4.5,
+   "gap": 4.3,
    "absences": [
     "Moses Moody",
     "Jimmy Butler III",
@@ -116,13 +116,12 @@
     "De'Anthony Melton",
     "Kristaps Porzingis",
     "Al Horford",
-    "Gary Payton II",
     "Kyrie Irving",
     "P.J. Washington",
     "Naji Marshall",
     "Dereck Lively II"
    ],
-   "captured_at": "2026-12-22T23:15+00:00",
+   "captured_at": "2026-12-23T01:44+00:00",
    "first_seen": {
     "time": "2026-12-22T13:37+00:00",
     "market_total": 227.5,
@@ -136,5 +135,5 @@
    }
   }
  },
- "updated": "2026-12-22T23:15+00:00"
+ "updated": "2026-12-23T01:44+00:00"
 }
