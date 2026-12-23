@@ -245,6 +245,25 @@ def main() -> None:
             venues.pmus_book_sizes([q for q in quotes if q.venue == "Polymarket US" and q.market_id in pm_ids])
 
     arb_list = lines.arbs(quotes, games_by_id)
+    # step 10 paper trading of the frozen rules on Kalshi moneylines: logs only, never places an order
+    if not args.no_venues:
+        try:
+            from . import paper
+            best = {}
+            for q in quotes:
+                if q.venue == "Kalshi" and q.market == "ml" and q.game_id is not None and q.side in ("yes", "no"):
+                    k = (q.game_id, "ask_home" if q.side == "yes" else "ask_away")
+                    best[k] = min(best.get(k, 9.0), float(q.ask))
+            prow = [dict(game_id=g["game_id"], tip_ts=g["tip_ts"], p_home=g.get("p_home"),
+                         ask_home=best.get((g["game_id"], "ask_home")), ask_away=best.get((g["game_id"], "ask_away")),
+                         label=f'{g["away"]} @ {g["home"]}') for g in slate if not g["started"]]
+            if prow:
+                log.info("paper: %d new paper bets", paper.record(pd.DataFrame(prow), datetime.now(timezone.utc).timestamp(), Path("data/paper")))
+            done = games[["game_id", "h_team_score", "a_team_score"]].dropna()
+            paper.score(Path("data/paper"), pd.DataFrame(dict(game_id=done.game_id.astype(int),
+                                                              home_won=(done.h_team_score > done.a_team_score).astype(int))))
+        except Exception as e:
+            log.warning("paper trading skipped: %s", e)
     grouped = lines.group(quotes)
     cal = model.CALIBRATION
     for g in slate:
