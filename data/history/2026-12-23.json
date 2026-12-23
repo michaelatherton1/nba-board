@@ -26,7 +26,7 @@
     "CJ McCollum",
     "Aaron Wiggins"
    ],
-   "captured_at": "2026-12-23T13:37+00:00",
+   "captured_at": "2026-12-23T15:47+00:00",
    "first_seen": {
     "time": "2026-12-23T13:37+00:00",
     "market_total": 218.5,
@@ -47,7 +47,7 @@
    "proj_morning": 207.6,
    "proj_report": 211.5,
    "model_used": "v2 + injury report",
-   "market_total": 207.5,
+   "market_total": 206.5,
    "margin": 2.5,
    "p_home": 0.574,
    "margin_morning": 1.6,
@@ -55,11 +55,11 @@
    "bpi_p_home": 0.631,
    "venue_main_totals": {
     "Kalshi": 207.5,
-    "Polymarket US": 207.5,
+    "Polymarket US": 206.5,
     "Novig": 206.5
    },
    "lean": "OVER",
-   "gap": 4.0,
+   "gap": 5.0,
    "absences": [
     "Paolo Banchero",
     "Franz Wagner",
@@ -67,7 +67,7 @@
     "Moussa Diabate",
     "Kon Knueppel"
    ],
-   "captured_at": "2026-12-23T13:37+00:00",
+   "captured_at": "2026-12-23T15:47+00:00",
    "first_seen": {
     "time": "2026-12-23T13:37+00:00",
     "market_total": 207.5,
@@ -105,7 +105,7 @@
     "Peyton Watson",
     "Jaylon Tyson"
    ],
-   "captured_at": "2026-12-23T13:37+00:00",
+   "captured_at": "2026-12-23T15:47+00:00",
    "first_seen": {
     "time": "2026-12-23T13:37+00:00",
     "market_total": 227.5,
@@ -146,7 +146,7 @@
     "Shaedon Sharpe",
     "Robert Williams III"
    ],
-   "captured_at": "2026-12-23T13:37+00:00",
+   "captured_at": "2026-12-23T15:47+00:00",
    "first_seen": {
     "time": "2026-12-23T13:37+00:00",
     "market_total": 216.5,
@@ -186,7 +186,7 @@
     "De'Aaron Fox",
     "Keldon Johnson"
    ],
-   "captured_at": "2026-12-23T13:37+00:00",
+   "captured_at": "2026-12-23T15:47+00:00",
    "first_seen": {
     "time": "2026-12-23T13:37+00:00",
     "market_total": 215.5,
@@ -214,7 +214,7 @@
    "p_home_morning": 0.692,
    "bpi_p_home": 0.758,
    "venue_main_totals": {
-    "Kalshi": 238.5,
+    "Kalshi": 236.5,
     "Polymarket US": 238.5,
     "Novig": 237.5
    },
@@ -225,7 +225,7 @@
     "Jalen Smith",
     "Noa Essengue"
    ],
-   "captured_at": "2026-12-23T13:37+00:00",
+   "captured_at": "2026-12-23T15:47+00:00",
    "first_seen": {
     "time": "2026-12-23T13:37+00:00",
     "market_total": 237.5,
@@ -266,7 +266,7 @@
     "Darryn Peterson",
     "Josh Green"
    ],
-   "captured_at": "2026-12-23T13:37+00:00",
+   "captured_at": "2026-12-23T15:47+00:00",
    "first_seen": {
     "time": "2026-12-23T13:37+00:00",
     "market_total": 224.5,
@@ -287,7 +287,7 @@
    "proj_morning": 225.6,
    "proj_report": 224.3,
    "model_used": "v2 + injury report",
-   "market_total": 224.5,
+   "market_total": 223.5,
    "margin": -11.1,
    "p_home": 0.202,
    "margin_morning": -8.4,
@@ -295,11 +295,11 @@
    "bpi_p_home": 0.313,
    "venue_main_totals": {
     "Kalshi": 223.5,
-    "Polymarket US": 224.5,
-    "Novig": 224.5
+    "Polymarket US": 223.5,
+    "Novig": 223.5
    },
-   "lean": "UNDER",
-   "gap": -0.2,
+   "lean": "OVER",
+   "gap": 0.8,
    "absences": [
     "LeBron James",
     "Joel Embiid",
@@ -308,7 +308,7 @@
     "Tari Eason",
     "Marcus Smart"
    ],
-   "captured_at": "2026-12-23T13:37+00:00",
+   "captured_at": "2026-12-23T15:47+00:00",
    "first_seen": {
     "time": "2026-12-23T13:37+00:00",
     "market_total": 224.5,
@@ -348,7 +348,7 @@
     "Jaylen Wells",
     "GG Jackson"
    ],
-   "captured_at": "2026-12-23T13:37+00:00",
+   "captured_at": "2026-12-23T15:47+00:00",
    "first_seen": {
     "time": "2026-12-23T13:37+00:00",
     "market_total": 216.5,
@@ -394,7 +394,7 @@
     "Bones Hyland",
     "Joan Beringer"
    ],
-   "captured_at": "2026-12-23T13:37+00:00",
+   "captured_at": "2026-12-23T15:47+00:00",
    "first_seen": {
     "time": "2026-12-23T13:37+00:00",
     "market_total": 228.5,
@@ -434,7 +434,7 @@
     "Jaron Pierre Jr.",
     "Karlo Matkovic"
    ],
-   "captured_at": "2026-12-23T13:37+00:00",
+   "captured_at": "2026-12-23T15:47+00:00",
    "first_seen": {
     "time": "2026-12-23T13:37+00:00",
     "market_total": 227.5,
@@ -455,7 +455,7 @@
    "proj_morning": 225.1,
    "proj_report": 224.3,
    "model_used": "v2 + injury report",
-   "market_total": 224.5,
+   "market_total": 225.5,
    "margin": 1.6,
    "p_home": 0.548,
    "margin_morning": 1.2,
@@ -464,10 +464,10 @@
    "venue_main_totals": {
     "Kalshi": 224.5,
     "Polymarket US": 224.5,
-    "Novig": 224.5
+    "Novig": 225.5
    },
    "lean": "UNDER",
-   "gap": -0.2,
+   "gap": -1.2,
    "absences": [
     "Miles Bridges",
     "Dillon Brooks",
@@ -481,7 +481,7 @@
     "T.J. McConnell",
     "Braden Smith"
    ],
-   "captured_at": "2026-12-23T13:37+00:00",
+   "captured_at": "2026-12-23T15:47+00:00",
    "first_seen": {
     "time": "2026-12-23T13:37+00:00",
     "market_total": 224.5,
@@ -519,7 +519,7 @@
     "Trevon Brazile",
     "Cam Whitmore"
    ],
-   "captured_at": "2026-12-23T13:37+00:00",
+   "captured_at": "2026-12-23T15:47+00:00",
    "first_seen": {
     "time": "2026-12-23T13:37+00:00",
     "market_total": 232.5,
@@ -540,7 +540,7 @@
    "proj_morning": 229.3,
    "proj_report": 231.8,
    "model_used": "v2 morning-of",
-   "market_total": 226.5,
+   "market_total": 227.5,
    "margin": -6.0,
    "p_home": 0.326,
    "margin_morning": -6.0,
@@ -548,17 +548,17 @@
    "bpi_p_home": 0.238,
    "venue_main_totals": {
     "Kalshi": 227.5,
-    "Polymarket US": 226.5,
-    "Novig": 226.5
+    "Polymarket US": 227.5,
+    "Novig": 227.5
    },
    "lean": "OVER",
-   "gap": 2.8,
+   "gap": 1.8,
    "absences": [
     "Keegan Murray",
     "Domantas Sabonis",
     "Leaky Black"
    ],
-   "captured_at": "2026-12-23T13:37+00:00",
+   "captured_at": "2026-12-23T15:47+00:00",
    "first_seen": {
     "time": "2026-12-23T13:37+00:00",
     "market_total": 226.5,
@@ -579,7 +579,7 @@
    "proj_morning": 227.4,
    "proj_report": 226.0,
    "model_used": "v2 morning-of",
-   "market_total": 227.5,
+   "market_total": 228.5,
    "margin": -3.4,
    "p_home": 0.401,
    "margin_morning": -3.4,
@@ -587,18 +587,18 @@
    "bpi_p_home": 0.444,
    "venue_main_totals": {
     "Kalshi": 227.5,
-    "Polymarket US": 227.5,
-    "Novig": 227.5
+    "Polymarket US": 228.5,
+    "Novig": 228.5
    },
    "lean": "UNDER",
-   "gap": -0.1,
+   "gap": -1.1,
    "absences": [
     "Bradley Beal",
     "Jordan Miller",
     "Keaton Wagler",
     "Isaiah Jackson"
    ],
-   "captured_at": "2026-12-23T13:37+00:00",
+   "captured_at": "2026-12-23T15:47+00:00",
    "first_seen": {
     "time": "2026-12-23T13:37+00:00",
     "market_total": 227.5,
@@ -613,5 +613,5 @@
    }
   }
  },
- "updated": "2026-12-23T13:37+00:00"
+ "updated": "2026-12-23T15:47+00:00"
 }
