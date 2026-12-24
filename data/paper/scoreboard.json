@@ -1,10 +1,25 @@
 {
- "updated": "2026-12-24T01:53+00:00",
- "bets_logged": 7,
+ "updated": "2026-12-24T13:41+00:00",
+ "bets_logged": 9,
  "rules": {
   "R1_plan": "25% model",
   "R2_model": "75% model"
  },
- "by_rule": {},
+ "by_rule": {
+  "R2_model": {
+   "settled": 7,
+   "win_rate": 0.429,
+   "avg_price": 0.399,
+   "staked": 68.68,
+   "pnl": 2.32,
+   "roi": 0.0338,
+   "avg_expected_edge_c": 4.32,
+   "closing_value_c": -1.55,
+   "closing_value_ci_c": [
+    -3.92,
+    0.94
+   ]
+  }
+ },
  "note": "Paper only. Step 9 found no edge after costs; ~100 settled bets are needed to read closing value."
 }
