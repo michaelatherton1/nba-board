@@ -463,13 +463,13 @@
   "401910183": {
    "away": "Indiana Pacers",
    "home": "Phoenix Suns",
-   "proj": 224.9,
+   "proj": 224.0,
    "proj_morning": 225.1,
-   "proj_report": 224.9,
+   "proj_report": 224.0,
    "model_used": "v2 + injury report",
    "market_total": 223.5,
-   "margin": 1.7,
-   "p_home": 0.552,
+   "margin": 1.0,
+   "p_home": 0.529,
    "margin_morning": 1.2,
    "p_home_morning": 0.536,
    "bpi_p_home": 0.624,
@@ -479,22 +479,17 @@
     "Novig": 223.5
    },
    "lean": "OVER",
-   "gap": 1.4,
+   "gap": 0.5,
    "absences": [
-    "Miles Bridges",
     "Dillon Brooks",
     "Collin Gillespie",
     "Mark Williams",
-    "Kelly Oubre Jr.",
-    "Ivica Zubac",
     "Tyrese Haliburton",
     "Quenton Jackson",
     "Ben Sheppard",
-    "Johnny Furphy",
-    "T.J. McConnell",
     "Braden Smith"
    ],
-   "captured_at": "2026-12-23T23:19+00:00",
+   "captured_at": "2026-12-24T01:44+00:00",
    "first_seen": {
     "time": "2026-12-23T13:37+00:00",
     "market_total": 224.5,
@@ -511,28 +506,28 @@
   "401910184": {
    "away": "Denver Nuggets",
    "home": "Los Angeles Lakers",
-   "proj": 229.9,
+   "proj": 229.7,
    "proj_morning": 228.4,
-   "proj_report": 229.9,
+   "proj_report": 229.7,
    "model_used": "v2 + injury report",
    "market_total": 233.5,
    "margin": 6.6,
-   "p_home": 0.692,
+   "p_home": 0.69,
    "margin_morning": 7.0,
    "p_home_morning": 0.701,
-   "bpi_p_home": 0.655,
+   "bpi_p_home": 0.643,
    "venue_main_totals": {
-    "Kalshi": 234.5,
+    "Kalshi": 232.5,
     "Polymarket US": 233.5,
     "Novig": 233.5
    },
    "lean": "UNDER",
-   "gap": -3.6,
+   "gap": -3.8,
    "absences": [
     "Trevon Brazile",
     "Cam Whitmore"
    ],
-   "captured_at": "2026-12-23T23:19+00:00",
+   "captured_at": "2026-12-24T01:44+00:00",
    "first_seen": {
     "time": "2026-12-23T13:37+00:00",
     "market_total": 232.5,
@@ -553,19 +548,19 @@
    "proj_morning": 229.3,
    "proj_report": 231.7,
    "model_used": "v2 + injury report",
-   "market_total": 226.5,
+   "market_total": 227.5,
    "margin": -6.0,
    "p_home": 0.325,
    "margin_morning": -6.0,
    "p_home_morning": 0.326,
-   "bpi_p_home": 0.238,
+   "bpi_p_home": 0.276,
    "venue_main_totals": {
     "Kalshi": 227.5,
     "Polymarket US": 226.5,
-    "Novig": 226.5
+    "Novig": 227.5
    },
    "lean": "OVER",
-   "gap": 5.2,
+   "gap": 4.2,
    "absences": [
     "Keegan Murray",
     "Leaky Black",
@@ -574,7 +569,7 @@
     "Naji Marshall",
     "Dereck Lively II"
    ],
-   "captured_at": "2026-12-23T23:19+00:00",
+   "captured_at": "2026-12-24T01:44+00:00",
    "first_seen": {
     "time": "2026-12-23T13:37+00:00",
     "market_total": 226.5,
@@ -595,19 +590,19 @@
    "proj_morning": 227.4,
    "proj_report": 226.3,
    "model_used": "v2 + injury report",
-   "market_total": 229.5,
+   "market_total": 228.5,
    "margin": -4.1,
    "p_home": 0.377,
    "margin_morning": -3.4,
    "p_home_morning": 0.401,
-   "bpi_p_home": 0.444,
+   "bpi_p_home": 0.453,
    "venue_main_totals": {
     "Kalshi": 229.5,
-    "Polymarket US": 229.5,
-    "Novig": 229.5
+    "Polymarket US": 228.5,
+    "Novig": 228.5
    },
    "lean": "UNDER",
-   "gap": -3.2,
+   "gap": -2.2,
    "absences": [
     "Bradley Beal",
     "Jordan Miller",
@@ -620,7 +615,7 @@
     "De'Anthony Melton",
     "Kristaps Porzingis"
    ],
-   "captured_at": "2026-12-23T23:19+00:00",
+   "captured_at": "2026-12-24T01:44+00:00",
    "first_seen": {
     "time": "2026-12-23T13:37+00:00",
     "market_total": 227.5,
@@ -635,5 +630,5 @@
    }
   }
  },
- "updated": "2026-12-23T23:19+00:00"
+ "updated": "2026-12-24T01:44+00:00"
 }
