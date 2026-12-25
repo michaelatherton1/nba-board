@@ -51,15 +51,16 @@
    "p_home": 0.706,
    "margin_morning": 7.2,
    "p_home_morning": 0.705,
-   "bpi_p_home": 0.739,
+   "bpi_p_home": 0.738,
    "venue_main_totals": {
     "Kalshi": 226.5,
+    "Polymarket US": 226.5,
     "Novig": 226.5
    },
    "lean": "OVER",
    "gap": 3.2,
    "absences": [],
-   "captured_at": "2026-12-25T06:55+00:00",
+   "captured_at": "2026-12-25T18:57+00:00",
    "first_seen": {
     "time": "2026-12-25T06:55+00:00",
     "market_total": 226.5,
@@ -84,10 +85,11 @@
    "p_home": 0.623,
    "margin_morning": 8.0,
    "p_home_morning": 0.724,
-   "bpi_p_home": 0.515,
+   "bpi_p_home": 0.51,
    "venue_main_totals": {
     "Kalshi": 219.5,
-    "Novig": 219.5
+    "Novig": 219.5,
+    "Polymarket US": 218.5
    },
    "lean": "UNDER",
    "gap": -2.9,
@@ -95,7 +97,7 @@
     "Luka Doncic",
     "Joel Embiid"
    ],
-   "captured_at": "2026-12-25T06:55+00:00",
+   "captured_at": "2026-12-25T18:57+00:00",
    "first_seen": {
     "time": "2026-12-25T06:55+00:00",
     "market_total": 219.5,
@@ -120,9 +122,10 @@
    "p_home": 0.532,
    "margin_morning": 2.5,
    "p_home_morning": 0.574,
-   "bpi_p_home": 0.642,
+   "bpi_p_home": 0.635,
    "venue_main_totals": {
     "Kalshi": 223.5,
+    "Polymarket US": 223.5,
     "Novig": 223.5
    },
    "lean": "UNDER",
@@ -140,7 +143,7 @@
     "Cason Wallace",
     "Jaylin Williams"
    ],
-   "captured_at": "2026-12-25T06:55+00:00",
+   "captured_at": "2026-12-25T18:57+00:00",
    "first_seen": {
     "time": "2026-12-25T06:55+00:00",
     "market_total": 223.5,
@@ -160,18 +163,19 @@
    "proj_morning": 231.2,
    "proj_report": 231.3,
    "model_used": "v2 + injury report",
-   "market_total": 233.5,
+   "market_total": 236.5,
    "margin": 0.8,
    "p_home": 0.525,
    "margin_morning": 2.4,
    "p_home_morning": 0.571,
-   "bpi_p_home": 0.4,
+   "bpi_p_home": 0.399,
    "venue_main_totals": {
-    "Kalshi": 233.5,
-    "Novig": 233.5
+    "Kalshi": 235.5,
+    "Polymarket US": 235.5,
+    "Novig": 236.5
    },
    "lean": "UNDER",
-   "gap": -2.2,
+   "gap": -5.2,
    "absences": [
     "Stephen Curry",
     "Moses Moody",
@@ -182,7 +186,7 @@
     "DeMar DeRozan",
     "Spencer Jones"
    ],
-   "captured_at": "2026-12-25T06:55+00:00",
+   "captured_at": "2026-12-25T18:57+00:00",
    "first_seen": {
     "time": "2026-12-25T06:55+00:00",
     "market_total": 233.5,
@@ -196,5 +200,5 @@
    }
   }
  },
- "updated": "2026-12-25T06:55+00:00"
+ "updated": "2026-12-25T18:57+00:00"
 }
