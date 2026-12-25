@@ -9,3 +9,7 @@ placed_at,rule,game_id,home_id,side,ask,contracts,fee,p_model,p_kalshi,p_est,edg
 2026-12-24T13:41+00:00,R2_model,401909099,,home,0.6,16,0.27,0.724,0.595,0.6917,0.0749,1798236000,Philadelphia 76ers @ Los Angeles Lakers
 2026-12-24T13:41+00:00,R2_model,401909100,,away,0.35,27,0.43,0.426,0.345,0.4057,0.0398,1798246800,Oklahoma City Thunder @ Minnesota Timberwolves
 2026-12-25T02:52+00:00,R2_model,401909097,,home,0.35,27,0.43,0.4,0.345,0.3863,0.0203,1798218000,San Antonio Spurs @ New York Knicks
+2026-12-25T07:00+00:00,R2_model,401910187,,away,0.64,15,0.25,0.71,0.63,0.69,0.0333,1798308000,Portland Trail Blazers @ Washington Wizards
+2026-12-25T07:00+00:00,R2_model,401910188,,away,0.35,27,0.43,0.43,0.35,0.41,0.0441,1798317000,Charlotte Hornets @ Atlanta Hawks
+2026-12-25T07:00+00:00,R2_model,401910193,,away,0.37,25,0.41,0.441,0.36,0.4208,0.0344,1798333200,Phoenix Suns @ Dallas Mavericks
+2026-12-25T07:00+00:00,R2_model,401910194,,away,0.69,14,0.21,0.756,0.685,0.7382,0.0333,1798342200,Memphis Grizzlies @ LA Clippers
