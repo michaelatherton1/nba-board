@@ -159,25 +159,24 @@
   "401909101": {
    "away": "Denver Nuggets",
    "home": "Golden State Warriors",
-   "proj": 232.1,
+   "proj": 233.5,
    "proj_morning": 231.2,
-   "proj_report": 232.1,
+   "proj_report": 233.5,
    "model_used": "v2 + injury report",
    "market_total": 236.5,
-   "margin": 0.1,
-   "p_home": 0.504,
+   "margin": 1.0,
+   "p_home": 0.531,
    "margin_morning": 2.4,
    "p_home_morning": 0.571,
-   "bpi_p_home": 0.399,
+   "bpi_p_home": 0.385,
    "venue_main_totals": {
-    "Kalshi": 235.5,
-    "Polymarket US": 235.5,
+    "Kalshi": 237.5,
+    "Polymarket US": 237.5,
     "Novig": 236.5
    },
    "lean": "UNDER",
-   "gap": -4.4,
+   "gap": -3.0,
    "absences": [
-    "Stephen Curry",
     "Moses Moody",
     "Jimmy Butler III",
     "De'Anthony Melton",
@@ -187,7 +186,7 @@
     "DeMar DeRozan",
     "Spencer Jones"
    ],
-   "captured_at": "2026-12-25T20:39+00:00",
+   "captured_at": "2026-12-26T02:39+00:00",
    "first_seen": {
     "time": "2026-12-25T06:55+00:00",
     "market_total": 233.5,
@@ -201,5 +200,5 @@
    }
   }
  },
- "updated": "2026-12-25T20:39+00:00"
+ "updated": "2026-12-26T02:39+00:00"
 }
