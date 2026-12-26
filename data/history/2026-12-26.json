@@ -46,13 +46,13 @@
   "401910188": {
    "away": "Charlotte Hornets",
    "home": "Atlanta Hawks",
-   "proj": 216.5,
+   "proj": 215.9,
    "proj_morning": 219.3,
-   "proj_report": 216.5,
+   "proj_report": 215.9,
    "model_used": "v2 + injury report",
    "market_total": 211.5,
-   "margin": 4.1,
-   "p_home": 0.621,
+   "margin": 4.8,
+   "p_home": 0.64,
    "margin_morning": 2.4,
    "p_home_morning": 0.571,
    "bpi_p_home": 0.741,
@@ -62,7 +62,7 @@
     "Polymarket US": 211.5
    },
    "lean": "OVER",
-   "gap": 5.0,
+   "gap": 4.4,
    "absences": [
     "Jalen Johnson",
     "CJ McCollum",
@@ -72,7 +72,7 @@
     "Kon Knueppel",
     "Coby White"
    ],
-   "captured_at": "2026-12-26T17:49+00:00",
+   "captured_at": "2026-12-26T19:28+00:00",
    "first_seen": {
     "time": "2026-12-26T06:36+00:00",
     "market_total": 215.5,
@@ -114,7 +114,7 @@
     "Quenton Jackson",
     "Ben Sheppard"
    ],
-   "captured_at": "2026-12-26T17:49+00:00",
+   "captured_at": "2026-12-26T19:28+00:00",
    "first_seen": {
     "time": "2026-12-26T06:36+00:00",
     "market_total": 232.5,
@@ -134,19 +134,19 @@
    "proj_morning": 220.6,
    "proj_report": 221.0,
    "model_used": "v2 + injury report",
-   "market_total": 225.5,
+   "market_total": 223.5,
    "margin": 2.9,
    "p_home": 0.587,
    "margin_morning": 3.2,
    "p_home_morning": 0.595,
    "bpi_p_home": 0.585,
    "venue_main_totals": {
-    "Kalshi": 225.5,
-    "Polymarket US": 225.5,
-    "Novig": 225.5
+    "Kalshi": 223.5,
+    "Polymarket US": 223.5,
+    "Novig": 223.5
    },
    "lean": "UNDER",
-   "gap": -4.5,
+   "gap": -2.5,
    "absences": [
     "Nolan Traore",
     "Ben Saraf",
@@ -154,7 +154,7 @@
     "Julian Reese",
     "Jaron Pierre Jr."
    ],
-   "captured_at": "2026-12-26T17:49+00:00",
+   "captured_at": "2026-12-26T19:28+00:00",
    "first_seen": {
     "time": "2026-12-26T06:36+00:00",
     "market_total": 225.5,
@@ -196,7 +196,7 @@
     "Jakob Poeltl",
     "Jamison Battle"
    ],
-   "captured_at": "2026-12-26T17:49+00:00",
+   "captured_at": "2026-12-26T19:28+00:00",
    "first_seen": {
     "time": "2026-12-26T06:36+00:00",
     "market_total": 215.5,
@@ -216,7 +216,7 @@
    "proj_morning": 222.3,
    "proj_report": 222.5,
    "model_used": "v2 + injury report",
-   "market_total": 221.5,
+   "market_total": 220.5,
    "margin": 1.6,
    "p_home": 0.547,
    "margin_morning": 2.0,
@@ -224,11 +224,11 @@
    "bpi_p_home": 0.556,
    "venue_main_totals": {
     "Kalshi": 220.5,
-    "Novig": 221.5,
-    "Polymarket US": 221.5
+    "Novig": 220.5,
+    "Polymarket US": 220.5
    },
    "lean": "OVER",
-   "gap": 1.0,
+   "gap": 2.0,
    "absences": [
     "Kyrie Irving",
     "P.J. Washington",
@@ -237,7 +237,7 @@
     "Collin Gillespie",
     "Mark Williams"
    ],
-   "captured_at": "2026-12-26T17:49+00:00",
+   "captured_at": "2026-12-26T19:28+00:00",
    "first_seen": {
     "time": "2026-12-26T06:36+00:00",
     "market_total": 221.5,
@@ -253,31 +253,32 @@
   "401910192": {
    "away": "Detroit Pistons",
    "home": "Chicago Bulls",
-   "proj": 226.7,
+   "proj": 226.9,
    "proj_morning": 227.5,
-   "proj_report": 226.7,
+   "proj_report": 226.9,
    "model_used": "v2 + injury report",
-   "market_total": 224.5,
-   "margin": -3.5,
-   "p_home": 0.397,
+   "market_total": 225.5,
+   "margin": -3.6,
+   "p_home": 0.393,
    "margin_morning": -3.7,
    "p_home_morning": 0.39,
    "bpi_p_home": 0.379,
    "venue_main_totals": {
-    "Kalshi": 224.5,
-    "Polymarket US": 224.5,
-    "Novig": 224.5
+    "Kalshi": 226.5,
+    "Polymarket US": 225.5,
+    "Novig": 225.5
    },
    "lean": "OVER",
-   "gap": 2.2,
+   "gap": 1.4,
    "absences": [
     "Jalen Smith",
     "Patrick Williams",
     "Cade Cunningham",
     "Jalen Duren",
-    "Taurean Prince"
+    "Taurean Prince",
+    "Elijah Harkless"
    ],
-   "captured_at": "2026-12-26T17:49+00:00",
+   "captured_at": "2026-12-26T19:28+00:00",
    "first_seen": {
     "time": "2026-12-26T06:36+00:00",
     "market_total": 225.5,
@@ -304,8 +305,8 @@
    "p_home_morning": 0.244,
    "bpi_p_home": 0.284,
    "venue_main_totals": {
-    "Kalshi": 220.5,
-    "Polymarket US": 222.5,
+    "Kalshi": 222.5,
+    "Polymarket US": 221.5,
     "Novig": 221.5
    },
    "lean": "OVER",
@@ -318,7 +319,7 @@
     "Ty Jerome",
     "GG Jackson"
    ],
-   "captured_at": "2026-12-26T17:49+00:00",
+   "captured_at": "2026-12-26T19:28+00:00",
    "first_seen": {
     "time": "2026-12-26T06:36+00:00",
     "market_total": 219.5,
@@ -332,5 +333,5 @@
    }
   }
  },
- "updated": "2026-12-26T17:49+00:00"
+ "updated": "2026-12-26T19:28+00:00"
 }
