@@ -9,8 +9,8 @@
    "proj_report": 226.1,
    "model_used": "v2 + injury report",
    "market_total": 219.5,
-   "margin": 13.1,
-   "p_home": 0.838,
+   "margin": 13.0,
+   "p_home": 0.837,
    "margin_morning": 4.9,
    "p_home_morning": 0.643,
    "bpi_p_home": 0.93,
@@ -31,7 +31,7 @@
     "Cason Wallace",
     "Jaylin Williams"
    ],
-   "captured_at": "2026-12-27T18:13+00:00",
+   "captured_at": "2026-12-27T19:53+00:00",
    "first_seen": {
     "time": "2026-12-27T06:29+00:00",
     "market_total": 218.5,
@@ -73,7 +73,7 @@
     "Justin Champagnie",
     "Tristan Vukcevic"
    ],
-   "captured_at": "2026-12-27T18:13+00:00",
+   "captured_at": "2026-12-27T19:53+00:00",
    "first_seen": {
     "time": "2026-12-27T06:29+00:00",
     "market_total": 228.5,
@@ -113,7 +113,7 @@
     "Kon Knueppel",
     "Coby White"
    ],
-   "captured_at": "2026-12-27T18:13+00:00",
+   "captured_at": "2026-12-27T19:53+00:00",
    "first_seen": {
     "time": "2026-12-27T06:29+00:00",
     "market_total": 219.5,
@@ -154,7 +154,7 @@
     "Ben Saraf",
     "Drake Powell"
    ],
-   "captured_at": "2026-12-27T18:13+00:00",
+   "captured_at": "2026-12-27T19:53+00:00",
    "first_seen": {
     "time": "2026-12-27T06:29+00:00",
     "market_total": 213.5,
@@ -175,7 +175,7 @@
    "proj_morning": 218.9,
    "proj_report": 219.7,
    "model_used": "v2 + injury report",
-   "market_total": 221.5,
+   "market_total": 222.5,
    "margin": 6.4,
    "p_home": 0.686,
    "margin_morning": 6.1,
@@ -183,11 +183,11 @@
    "bpi_p_home": 0.707,
    "venue_main_totals": {
     "Kalshi": 222.5,
-    "Novig": 221.5,
-    "Polymarket US": 221.5
+    "Novig": 222.5,
+    "Polymarket US": 222.5
    },
    "lean": "UNDER",
-   "gap": -1.8,
+   "gap": -2.8,
    "absences": [
     "Paolo Banchero",
     "Franz Wagner",
@@ -199,7 +199,7 @@
     "Ousmane Dieng",
     "Kam Jones"
    ],
-   "captured_at": "2026-12-27T18:13+00:00",
+   "captured_at": "2026-12-27T19:53+00:00",
    "first_seen": {
     "time": "2026-12-27T06:29+00:00",
     "market_total": 220.5,
@@ -220,7 +220,7 @@
    "proj_morning": 240.6,
    "proj_report": 241.7,
    "model_used": "v2 + injury report",
-   "market_total": 235.5,
+   "market_total": 234.5,
    "margin": -2.3,
    "p_home": 0.431,
    "margin_morning": -1.8,
@@ -228,11 +228,11 @@
    "bpi_p_home": 0.337,
    "venue_main_totals": {
     "Kalshi": 235.5,
-    "Polymarket US": 235.5,
-    "Novig": 235.5
+    "Polymarket US": 234.5,
+    "Novig": 234.5
    },
    "lean": "OVER",
-   "gap": 6.2,
+   "gap": 7.2,
    "absences": [
     "Keegan Murray",
     "Leaky Black",
@@ -240,7 +240,7 @@
     "Jusuf Nurkic",
     "Josh Green"
    ],
-   "captured_at": "2026-12-27T18:13+00:00",
+   "captured_at": "2026-12-27T19:53+00:00",
    "first_seen": {
     "time": "2026-12-27T06:29+00:00",
     "market_total": 234.5,
@@ -257,13 +257,13 @@
   "401910201": {
    "away": "Portland Trail Blazers",
    "home": "Detroit Pistons",
-   "proj": 220.3,
+   "proj": 222.9,
    "proj_morning": 220.3,
-   "proj_report": 220.8,
-   "model_used": "v2 morning-of",
+   "proj_report": 222.9,
+   "model_used": "v2 + injury report",
    "market_total": 218.5,
-   "margin": 0.8,
-   "p_home": 0.523,
+   "margin": 0.4,
+   "p_home": 0.512,
    "margin_morning": 0.8,
    "p_home_morning": 0.523,
    "bpi_p_home": 0.602,
@@ -273,9 +273,18 @@
     "Polymarket US": 218.5
    },
    "lean": "OVER",
-   "gap": 1.8,
-   "absences": [],
-   "captured_at": "2026-12-27T18:13+00:00",
+   "gap": 4.4,
+   "absences": [
+    "Cade Cunningham",
+    "Jalen Duren",
+    "John Collins",
+    "Taurean Prince",
+    "Tolu Smith",
+    "Damian Lillard",
+    "Shaedon Sharpe",
+    "Robert Williams III"
+   ],
+   "captured_at": "2026-12-27T19:53+00:00",
    "first_seen": {
     "time": "2026-12-27T06:29+00:00",
     "market_total": 217.5,
@@ -292,29 +301,33 @@
   "401910202": {
    "away": "Atlanta Hawks",
    "home": "San Antonio Spurs",
-   "proj": 219.4,
+   "proj": 220.0,
    "proj_morning": 219.4,
-   "proj_report": 220.9,
-   "model_used": "v2 morning-of",
-   "market_total": 221.5,
-   "margin": 8.5,
-   "p_home": 0.739,
+   "proj_report": 220.0,
+   "model_used": "v2 + injury report",
+   "market_total": 218.5,
+   "margin": 4.0,
+   "p_home": 0.618,
    "margin_morning": 8.5,
    "p_home_morning": 0.739,
    "bpi_p_home": 0.7,
    "venue_main_totals": {
-    "Kalshi": 220.5,
-    "Polymarket US": 221.5,
-    "Novig": 221.5
+    "Kalshi": 218.5,
+    "Polymarket US": 218.5,
+    "Novig": 218.5
    },
-   "lean": "UNDER",
-   "gap": -2.1,
+   "lean": "OVER",
+   "gap": 1.5,
    "absences": [
     "Victor Wembanyama",
     "De'Aaron Fox",
-    "Keldon Johnson"
+    "Keldon Johnson",
+    "Jalen Johnson",
+    "CJ McCollum",
+    "Aaron Wiggins",
+    "Corey Kispert"
    ],
-   "captured_at": "2026-12-27T18:13+00:00",
+   "captured_at": "2026-12-27T19:53+00:00",
    "first_seen": {
     "time": "2026-12-27T06:29+00:00",
     "market_total": 219.5,
@@ -354,7 +367,7 @@
     "DeMar DeRozan",
     "Spencer Jones"
    ],
-   "captured_at": "2026-12-27T18:13+00:00",
+   "captured_at": "2026-12-27T19:53+00:00",
    "first_seen": {
     "time": "2026-12-27T06:29+00:00",
     "market_total": 232.5,
@@ -401,7 +414,7 @@
     "Joan Beringer",
     "Jaylen Clark"
    ],
-   "captured_at": "2026-12-27T18:13+00:00",
+   "captured_at": "2026-12-27T19:53+00:00",
    "first_seen": {
     "time": "2026-12-27T06:29+00:00",
     "market_total": 226.5,
@@ -438,7 +451,7 @@
    "absences": [
     "Joel Embiid"
    ],
-   "captured_at": "2026-12-27T18:13+00:00",
+   "captured_at": "2026-12-27T19:53+00:00",
    "first_seen": {
     "time": "2026-12-27T06:29+00:00",
     "market_total": 221.5,
@@ -459,23 +472,23 @@
    "proj_morning": 223.4,
    "proj_report": 220.4,
    "model_used": "v2 morning-of",
-   "market_total": 221.5,
+   "market_total": 222.5,
    "margin": 0.2,
    "p_home": 0.505,
    "margin_morning": 0.2,
    "p_home_morning": 0.505,
    "bpi_p_home": 0.549,
    "venue_main_totals": {
-    "Kalshi": 220.5,
-    "Polymarket US": 220.5,
-    "Novig": 221.5
+    "Kalshi": 222.5,
+    "Polymarket US": 222.5,
+    "Novig": 222.5
    },
    "lean": "OVER",
-   "gap": 1.9,
+   "gap": 0.9,
    "absences": [
     "Luka Doncic"
    ],
-   "captured_at": "2026-12-27T18:13+00:00",
+   "captured_at": "2026-12-27T19:53+00:00",
    "first_seen": {
     "time": "2026-12-27T06:29+00:00",
     "market_total": 220.5,
@@ -490,5 +503,5 @@
    }
   }
  },
- "updated": "2026-12-27T18:13+00:00"
+ "updated": "2026-12-27T19:53+00:00"
 }
