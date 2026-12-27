@@ -298,19 +298,19 @@
    "proj_morning": 222.6,
    "proj_report": 221.6,
    "model_used": "v2 + injury report",
-   "market_total": 221.5,
+   "market_total": 222.5,
    "margin": -10.4,
    "p_home": 0.216,
    "margin_morning": -9.3,
    "p_home_morning": 0.244,
-   "bpi_p_home": 0.284,
+   "bpi_p_home": 0.283,
    "venue_main_totals": {
     "Kalshi": 222.5,
     "Polymarket US": 221.5,
-    "Novig": 221.5
+    "Novig": 222.5
    },
-   "lean": "OVER",
-   "gap": 0.1,
+   "lean": "UNDER",
+   "gap": -0.9,
    "absences": [
     "Darius Garland",
     "Bradley Beal",
@@ -319,7 +319,7 @@
     "Ty Jerome",
     "GG Jackson"
    ],
-   "captured_at": "2026-12-26T19:28+00:00",
+   "captured_at": "2026-12-27T01:55+00:00",
    "first_seen": {
     "time": "2026-12-26T06:36+00:00",
     "market_total": 219.5,
@@ -333,5 +333,5 @@
    }
   }
  },
- "updated": "2026-12-26T19:28+00:00"
+ "updated": "2026-12-27T01:55+00:00"
 }
