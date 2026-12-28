@@ -25,6 +25,39 @@ ET = ZoneInfo("America/New_York")
 CT = ZoneInfo("America/Chicago")
 
 
+# Kalshi's NBA game-market codes (checked against 400 KXNBAGAME events, Jan-Apr 2026)
+_KCODE = {"Atlanta Hawks": "ATL", "Boston Celtics": "BOS", "Brooklyn Nets": "BKN", "Charlotte Hornets": "CHA",
+          "Chicago Bulls": "CHI", "Cleveland Cavaliers": "CLE", "Dallas Mavericks": "DAL", "Denver Nuggets": "DEN",
+          "Detroit Pistons": "DET", "Golden State Warriors": "GSW", "Houston Rockets": "HOU", "Indiana Pacers": "IND",
+          "LA Clippers": "LAC", "Los Angeles Lakers": "LAL", "Memphis Grizzlies": "MEM", "Miami Heat": "MIA",
+          "Milwaukee Bucks": "MIL", "Minnesota Timberwolves": "MIN", "New Orleans Pelicans": "NOP",
+          "New York Knicks": "NYK", "Oklahoma City Thunder": "OKC", "Orlando Magic": "ORL", "Philadelphia 76ers": "PHI",
+          "Phoenix Suns": "PHX", "Portland Trail Blazers": "POR", "Sacramento Kings": "SAC", "San Antonio Spurs": "SAS",
+          "Toronto Raptors": "TOR", "Utah Jazz": "UTA", "Washington Wizards": "WAS"}
+
+
+def _kalshi_tickers(tip_ts, away, home):
+    """(home market, away market) tickers, e.g. KXNBAGAME-26DEC27DETATL-ATL; empty if a team is unknown."""
+    a, h = _KCODE.get(away), _KCODE.get(home)
+    if not tip_ts or not a or not h:
+        return "", ""
+    d = datetime.fromtimestamp(tip_ts, timezone.utc).astimezone(ZoneInfo("America/New_York"))
+    ev = f"KXNBAGAME-{d:%y}{d.strftime('%b').upper()}{d:%d}{a}{h}"
+    return f"{ev}-{h}", f"{ev}-{a}"
+
+
+def _history_tickers(hist_dir):
+    """Lookup for games logged before tickers were recorded: date, home and away from the history snapshots."""
+    def lookup(gid):
+        for f in sorted(Path(hist_dir).glob("*.json"), reverse=True)[:10]:
+            e = (json.loads(f.read_text()).get("games") or {}).get(str(gid))
+            if e and e.get("home") and e.get("away"):
+                d = datetime.strptime(f.stem, "%Y-%m-%d").replace(hour=17, tzinfo=timezone.utc)   # noon ET that day
+                return _kalshi_tickers(d.timestamp(), e["away"], e["home"])
+        return None
+    return lookup
+
+
 def _bench(hist_dir, games):
     try:
         from . import benchmark
@@ -256,9 +289,13 @@ def main() -> None:
                     best[k] = min(best.get(k, 9.0), float(q.ask))
             prow = [dict(game_id=g["game_id"], tip_ts=g["tip_ts"], p_home=g.get("p_home"),
                          ask_home=best.get((g["game_id"], "ask_home")), ask_away=best.get((g["game_id"], "ask_away")),
-                         label=f'{g["away"]} @ {g["home"]}') for g in slate if not g["started"]]
+                         label=f'{g["away"]} @ {g["home"]}',
+                         **dict(zip(("home_ticker", "away_ticker"), _kalshi_tickers(g["tip_ts"], g["away"], g["home"]))))
+                    for g in slate if not g["started"]]
             if prow:
                 log.info("paper: %d new paper bets", paper.record(pd.DataFrame(prow), datetime.now(timezone.utc).timestamp(), Path("data/paper")))
+            log.info("paper: %d Kalshi closing prices fetched", paper.fetch_closes(
+                Path("data/paper"), datetime.now(timezone.utc).timestamp(), lookup=_history_tickers(hist_dir)))
             done = games[["game_id", "h_team_score", "a_team_score"]].dropna()
             paper.score(Path("data/paper"), pd.DataFrame(dict(game_id=done.game_id.astype(int),
                                                               home_won=(done.h_team_score > done.a_team_score).astype(int))))
