@@ -216,7 +216,7 @@ def _boot_ci(v: np.ndarray) -> list[float]:
     return [round(100 * float(np.percentile(bs, 2.5)), 2), round(100 * float(np.percentile(bs, 97.5)), 2)]
 
 
-def score(out_dir: Path, results: pd.DataFrame) -> dict | None:
+def score(out_dir: Path, results: pd.DataFrame, now: float | None = None) -> dict | None:
     """results: game_id, home_won (1/0) from the result's home side, optional res_home_id (to undo a home/away swap).
     Writes scoreboard.json beside the logs. Never edits bets.csv."""
     out_dir = Path(out_dir)
@@ -241,24 +241,27 @@ def score(out_dir: Path, results: pd.DataFrame) -> dict | None:
                rules={k: f"{int(v * 100)}% model" for k, v in RULES.items()}, by_rule={},
                note="Paper only. Step 9 found no edge after costs; ~100 settled bets are needed to read closing value. "
                     "all_games_model_side buys the model's side at the first logged ask in every game with a true close.")
-    for rule, g in x.groupby("rule"):
-        win = np.where(g.side == "home", g.home_won, 1 - g.home_won)
-        stake = g.contracts * g.ask + g.fee
-        pnl = g.contracts * (win - g.ask) - g.fee
-        cl = g.game_id.map(close)
-        cl = np.where(g.side == "home", cl, 1 - cl)
-        cv = cl - g.ask - g.fee / g.contracts
-        res_src = dict(true_close=int(g.game_id.isin(true_close.index).sum()))
-        res = dict(settled=int(len(g)), win_rate=round(float(win.mean()), 3), avg_price=round(float(g.ask.mean()), 3),
-                   staked=round(float(stake.sum()), 2), pnl=round(float(pnl.sum()), 2),
-                   roi=round(float(pnl.sum() / stake.sum()), 4), avg_expected_edge_c=round(100 * float(g.edge.mean()), 2))
-        ok = ~np.isnan(cv)
-        if ok.sum():
-            v = cv[ok]
-            rng = np.random.default_rng(0)
-            bs = [v[rng.integers(0, len(v), len(v))].mean() for _ in range(2000)] if len(v) > 1 else [v.mean()]
-            res.update(closing_value_c=round(100 * float(v.mean()), 2), closing_value_ci_c=_boot_ci(v),
-                       closes_from_kalshi_history=res_src["true_close"])
+    # closing value needs only a pre-tip close, not a final score: count every bet that has one
+    now = time.time() if now is None else now
+    cvb = bets[bets.game_id.isin(close.dropna().index) & (bets.tip_ts < now)].copy()
+    if len(cvb):
+        c2 = cvb.game_id.map(close)
+        cvb["cv"] = np.where(cvb.side == "home", c2, 1 - c2) - cvb.ask - cvb.fee / cvb.contracts
+    for rule in sorted(set(bets.rule)):
+        g = x[x.rule == rule]
+        res = dict(settled=int(len(g)))
+        if len(g):
+            win = np.where(g.side == "home", g.home_won, 1 - g.home_won)
+            stake = g.contracts * g.ask + g.fee
+            pnl = g.contracts * (win - g.ask) - g.fee
+            res.update(win_rate=round(float(win.mean()), 3), avg_price=round(float(g.ask.mean()), 3),
+                       staked=round(float(stake.sum()), 2), pnl=round(float(pnl.sum()), 2),
+                       roi=round(float(pnl.sum() / stake.sum()), 4), avg_expected_edge_c=round(100 * float(g.edge.mean()), 2))
+        h = cvb[cvb.rule == rule] if len(cvb) else cvb
+        v = h["cv"].to_numpy() if len(h) else np.array([])
+        if len(v):
+            res.update(bets_with_close=int(len(v)), closing_value_c=round(100 * float(v.mean()), 2),
+                       closing_value_ci_c=_boot_ci(v), closes_from_kalshi_history=int(h.game_id.isin(true_close.index).sum()))
         out["by_rule"][rule] = res
     # every logged game that has a true close: buy the model's side at the first logged ask (no rule filter)
     first = pre.groupby("game_id").first()

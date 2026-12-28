@@ -28,7 +28,7 @@ def test_all():
         later = rows.assign(ask_home=[0.62, 0.52, 0.5, 0.6], ask_away=[0.40, 0.50, 0.52, 0.42])
         paper.record(later, now + 3600, out)
         res = pd.DataFrame(dict(game_id=[1], home_won=[0], res_home_id=[99]))   # result feed swapped home/away
-        s = paper.score(out, res)["by_rule"]["R2_model"]
+        s = paper.score(out, res, now=now + 8000)["by_rule"]["R2_model"]
         assert s["settled"] == 1 and s["win_rate"] == 1.0, s   # swap undone: logged home team won
         assert s["closing_value_c"] > 0, s
     # true close from mocked Kalshi candles: home market mid 0.60, away market mid 0.41 -> home 0.595
@@ -48,7 +48,7 @@ def test_all():
         c = pd.read_csv(out / "closes.csv")
         assert abs(c.p_close_home.iloc[0] - 0.595) < 1e-9, c
         assert paper.fetch_closes(out, now + 9000, get=fake_get) == 0          # not fetched twice
-        s = paper.score(out, pd.DataFrame(dict(game_id=[7], home_won=[1])))
+        s = paper.score(out, pd.DataFrame(dict(game_id=[7], home_won=[1])), now=now + 9000)
         a = s["all_games_model_side"]
         assert a["games"] == 1 and abs(a["before_fee_c"] - (59.5 - 54)) < 1e-6, a
     # games logged before tickers existed use the lookup
