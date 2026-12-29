@@ -4,32 +4,31 @@
   "401910207": {
    "away": "New Orleans Pelicans",
    "home": "Toronto Raptors",
-   "proj": 220.7,
+   "proj": 221.0,
    "proj_morning": 220.9,
-   "proj_report": 220.7,
+   "proj_report": 221.0,
    "model_used": "v2 + injury report",
-   "market_total": 222.5,
-   "margin": 4.6,
-   "p_home": 0.636,
+   "market_total": 223.5,
+   "margin": 4.7,
+   "p_home": 0.638,
    "margin_morning": 5.0,
    "p_home_morning": 0.646,
    "bpi_p_home": 0.63,
    "venue_main_totals": {
     "Kalshi": 223.5,
-    "Novig": 222.5,
+    "Novig": 223.5,
     "Polymarket US": 222.5
    },
    "lean": "UNDER",
-   "gap": -1.8,
+   "gap": -2.5,
    "absences": [
     "Scottie Barnes",
     "Kawhi Leonard",
-    "Jamison Battle",
     "Tyreke Key",
     "Julian Reese",
     "Jaron Pierre Jr."
    ],
-   "captured_at": "2026-12-28T22:55+00:00",
+   "captured_at": "2026-12-29T00:14+00:00",
    "first_seen": {
     "time": "2026-12-28T07:20+00:00",
     "market_total": 223.5,
@@ -57,7 +56,7 @@
    "p_home_morning": 0.8,
    "bpi_p_home": 0.787,
    "venue_main_totals": {
-    "Kalshi": 223.5,
+    "Kalshi": 221.5,
     "Polymarket US": 222.5,
     "Novig": 222.5
    },
@@ -66,7 +65,7 @@
    "absences": [
     "Jaylon Tyson"
    ],
-   "captured_at": "2026-12-28T22:55+00:00",
+   "captured_at": "2026-12-29T00:14+00:00",
    "first_seen": {
     "time": "2026-12-28T07:20+00:00",
     "market_total": 222.5,
@@ -111,7 +110,7 @@
     "Kristaps Porzingis",
     "Al Horford"
    ],
-   "captured_at": "2026-12-28T22:55+00:00",
+   "captured_at": "2026-12-29T00:14+00:00",
    "first_seen": {
     "time": "2026-12-28T07:20+00:00",
     "market_total": 218.5,
@@ -137,7 +136,7 @@
    "p_home": 0.528,
    "margin_morning": -0.2,
    "p_home_morning": 0.495,
-   "bpi_p_home": 0.503,
+   "bpi_p_home": 0.49,
    "venue_main_totals": {
     "Kalshi": 229.5,
     "Polymarket US": 229.5,
@@ -157,7 +156,7 @@
     "Joan Beringer",
     "Jaylen Clark"
    ],
-   "captured_at": "2026-12-28T22:55+00:00",
+   "captured_at": "2026-12-29T00:14+00:00",
    "first_seen": {
     "time": "2026-12-28T07:20+00:00",
     "market_total": 229.5,
@@ -172,5 +171,5 @@
    }
   }
  },
- "updated": "2026-12-28T22:55+00:00"
+ "updated": "2026-12-29T00:14+00:00"
 }
