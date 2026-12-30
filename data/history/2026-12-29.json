@@ -340,28 +340,27 @@
   "401910219": {
    "away": "Houston Rockets",
    "home": "Los Angeles Lakers",
-   "proj": 226.6,
+   "proj": 229.4,
    "proj_morning": 224.7,
-   "proj_report": 226.6,
+   "proj_report": 229.4,
    "model_used": "v2 + injury report",
-   "market_total": 224.5,
-   "margin": -5.0,
-   "p_home": 0.352,
+   "market_total": 226.5,
+   "margin": -3.5,
+   "p_home": 0.395,
    "margin_morning": -6.5,
    "p_home_morning": 0.312,
    "bpi_p_home": 0.391,
    "venue_main_totals": {
-    "Kalshi": 223.5,
-    "Polymarket US": 224.5,
-    "Novig": 224.5
+    "Kalshi": 225.5,
+    "Polymarket US": 225.5,
+    "Novig": 226.5
    },
    "lean": "OVER",
-   "gap": 2.1,
+   "gap": 2.9,
    "absences": [
-    "Luka Doncic",
     "Tari Eason"
    ],
-   "captured_at": "2026-12-29T21:52+00:00",
+   "captured_at": "2026-12-30T03:00+00:00",
    "first_seen": {
     "time": "2026-12-29T07:38+00:00",
     "market_total": 226.5,
@@ -376,5 +375,5 @@
    }
   }
  },
- "updated": "2026-12-29T21:52+00:00"
+ "updated": "2026-12-30T03:00+00:00"
 }
