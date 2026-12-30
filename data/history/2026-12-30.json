@@ -4,34 +4,35 @@
   "401910220": {
    "away": "New Orleans Pelicans",
    "home": "Detroit Pistons",
-   "proj": 219.1,
+   "proj": 218.6,
    "proj_morning": 219.9,
-   "proj_report": 219.1,
+   "proj_report": 218.6,
    "model_used": "v2 + injury report",
-   "market_total": 219.5,
-   "margin": 8.3,
-   "p_home": 0.734,
+   "market_total": 217.5,
+   "margin": 9.2,
+   "p_home": 0.757,
    "margin_morning": 7.8,
    "p_home_morning": 0.721,
    "bpi_p_home": 0.838,
    "venue_main_totals": {
-    "Kalshi": 220.5,
-    "Polymarket US": 220.5,
-    "Novig": 219.5
+    "Kalshi": 218.5,
+    "Polymarket US": 218.5,
+    "Novig": 217.5
    },
-   "lean": "UNDER",
-   "gap": -0.4,
+   "lean": "OVER",
+   "gap": 1.1,
    "absences": [
     "Cade Cunningham",
     "Jalen Duren",
     "John Collins",
     "Taurean Prince",
     "Tolu Smith",
+    "Michael Porter Jr.",
     "Saddiq Bey",
     "Julian Reese",
     "Jaron Pierre Jr."
    ],
-   "captured_at": "2026-12-30T07:12+00:00",
+   "captured_at": "2026-12-30T19:52+00:00",
    "first_seen": {
     "time": "2026-12-30T07:12+00:00",
     "market_total": 219.5,
@@ -48,23 +49,23 @@
   "401910221": {
    "away": "Washington Wizards",
    "home": "Toronto Raptors",
-   "proj": 225.4,
+   "proj": 225.6,
    "proj_morning": 223.2,
-   "proj_report": 225.4,
+   "proj_report": 225.6,
    "model_used": "v2 + injury report",
-   "market_total": 221.5,
-   "margin": 7.3,
-   "p_home": 0.708,
+   "market_total": 218.5,
+   "margin": 7.7,
+   "p_home": 0.72,
    "margin_morning": 5.8,
    "p_home_morning": 0.668,
-   "bpi_p_home": 0.609,
+   "bpi_p_home": 0.617,
    "venue_main_totals": {
-    "Kalshi": 220.5,
-    "Novig": 221.5,
-    "Polymarket US": 221.5
+    "Kalshi": 218.5,
+    "Novig": 218.5,
+    "Polymarket US": 217.5
    },
    "lean": "OVER",
-   "gap": 3.9,
+   "gap": 7.1,
    "absences": [
     "Scottie Barnes",
     "Immanuel Quickley",
@@ -76,7 +77,7 @@
     "Justin Champagnie",
     "Tristan Vukcevic"
    ],
-   "captured_at": "2026-12-30T07:12+00:00",
+   "captured_at": "2026-12-30T19:52+00:00",
    "first_seen": {
     "time": "2026-12-30T07:12+00:00",
     "market_total": 221.5,
@@ -93,27 +94,29 @@
   "401910222": {
    "away": "Boston Celtics",
    "home": "Chicago Bulls",
-   "proj": 228.4,
-   "proj_morning": 228.4,
-   "proj_report": 228.6,
-   "model_used": "v2 morning-of",
+   "proj": 228.3,
+   "proj_morning": 228.1,
+   "proj_report": 228.3,
+   "model_used": "v2 + injury report",
    "market_total": 226.5,
-   "margin": -12.5,
-   "p_home": 0.175,
-   "margin_morning": -12.5,
-   "p_home_morning": 0.175,
-   "bpi_p_home": 0.189,
+   "margin": -12.0,
+   "p_home": 0.182,
+   "margin_morning": -12.6,
+   "p_home_morning": 0.172,
+   "bpi_p_home": 0.192,
    "venue_main_totals": {
     "Kalshi": 226.5,
-    "Polymarket US": 225.5,
+    "Polymarket US": 226.5,
     "Novig": 226.5
    },
    "lean": "OVER",
-   "gap": 1.9,
+   "gap": 1.8,
    "absences": [
+    "Jalen Smith",
+    "Jaylin Sellers",
     "Devin Carter"
    ],
-   "captured_at": "2026-12-30T07:12+00:00",
+   "captured_at": "2026-12-30T19:52+00:00",
    "first_seen": {
     "time": "2026-12-30T07:12+00:00",
     "market_total": 226.5,
@@ -132,26 +135,26 @@
    "home": "Phoenix Suns",
    "proj": 219.8,
    "proj_morning": 219.8,
-   "proj_report": 219.8,
+   "proj_report": 220.0,
    "model_used": "v2 morning-of",
-   "market_total": 219.5,
-   "margin": 3.8,
-   "p_home": 0.613,
-   "margin_morning": 3.8,
-   "p_home_morning": 0.613,
-   "bpi_p_home": 0.477,
+   "market_total": 221.5,
+   "margin": 3.0,
+   "p_home": 0.59,
+   "margin_morning": 3.0,
+   "p_home_morning": 0.59,
+   "bpi_p_home": 0.466,
    "venue_main_totals": {
-    "Kalshi": 218.5,
-    "Novig": 219.5,
-    "Polymarket US": 219.5
+    "Kalshi": 222.5,
+    "Novig": 221.5,
+    "Polymarket US": 222.5
    },
-   "lean": "OVER",
-   "gap": 0.3,
+   "lean": "UNDER",
+   "gap": -1.7,
    "absences": [
     "Dillon Brooks",
     "Mark Williams"
    ],
-   "captured_at": "2026-12-30T07:12+00:00",
+   "captured_at": "2026-12-30T19:52+00:00",
    "first_seen": {
     "time": "2026-12-30T07:12+00:00",
     "market_total": 219.5,
@@ -168,30 +171,31 @@
   "401910224": {
    "away": "New York Knicks",
    "home": "Utah Jazz",
-   "proj": 231.0,
+   "proj": 232.1,
    "proj_morning": 230.8,
-   "proj_report": 231.0,
+   "proj_report": 232.1,
    "model_used": "v2 + injury report",
-   "market_total": 226.5,
-   "margin": -4.1,
-   "p_home": 0.378,
+   "market_total": 225.5,
+   "margin": -4.5,
+   "p_home": 0.367,
    "margin_morning": -4.0,
    "p_home_morning": 0.381,
-   "bpi_p_home": 0.355,
+   "bpi_p_home": 0.353,
    "venue_main_totals": {
     "Kalshi": 225.5,
-    "Polymarket US": 226.5,
-    "Novig": 226.5
+    "Polymarket US": 225.5,
+    "Novig": 225.5
    },
    "lean": "OVER",
-   "gap": 4.5,
+   "gap": 6.6,
    "absences": [
     "Darryn Peterson",
+    "Jaxson Hayes",
     "Jusuf Nurkic",
     "Josh Green",
     "Miles McBride"
    ],
-   "captured_at": "2026-12-30T07:12+00:00",
+   "captured_at": "2026-12-30T19:52+00:00",
    "first_seen": {
     "time": "2026-12-30T07:12+00:00",
     "market_total": 226.5,
@@ -208,23 +212,23 @@
   "401910225": {
    "away": "Houston Rockets",
    "home": "Golden State Warriors",
-   "proj": 228.3,
-   "proj_morning": 228.3,
+   "proj": 228.5,
+   "proj_morning": 228.5,
    "proj_report": 227.3,
    "model_used": "v2 morning-of",
-   "market_total": 220.5,
-   "margin": -5.1,
-   "p_home": 0.351,
-   "margin_morning": -5.1,
-   "p_home_morning": 0.351,
-   "bpi_p_home": 0.242,
+   "market_total": 222.5,
+   "margin": -4.7,
+   "p_home": 0.363,
+   "margin_morning": -4.7,
+   "p_home_morning": 0.363,
+   "bpi_p_home": 0.25,
    "venue_main_totals": {
-    "Kalshi": 220.5,
-    "Polymarket US": 220.5,
-    "Novig": 220.5
+    "Kalshi": 222.5,
+    "Polymarket US": 222.5,
+    "Novig": 222.5
    },
    "lean": "OVER",
-   "gap": 7.8,
+   "gap": 6.0,
    "absences": [
     "Stephen Curry",
     "Moses Moody",
@@ -234,7 +238,7 @@
     "Kristaps Porzingis",
     "Will Richard"
    ],
-   "captured_at": "2026-12-30T07:12+00:00",
+   "captured_at": "2026-12-30T19:52+00:00",
    "first_seen": {
     "time": "2026-12-30T07:12+00:00",
     "market_total": 220.5,
@@ -249,5 +253,5 @@
    }
   }
  },
- "updated": "2026-12-30T07:12+00:00"
+ "updated": "2026-12-30T19:52+00:00"
 }
