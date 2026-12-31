@@ -225,7 +225,7 @@
    "proj_morning": 226.7,
    "proj_report": 224.3,
    "model_used": "v2 + injury report",
-   "market_total": 224.5,
+   "market_total": 223.5,
    "margin": -4.5,
    "p_home": 0.367,
    "margin_morning": -4.4,
@@ -234,10 +234,10 @@
    "venue_main_totals": {
     "Kalshi": 224.5,
     "Polymarket US": 224.5,
-    "Novig": 224.5
+    "Novig": 223.5
    },
-   "lean": "UNDER",
-   "gap": -0.2,
+   "lean": "OVER",
+   "gap": 0.8,
    "absences": [
     "De'Andre Hunter",
     "Leaky Black",
@@ -245,7 +245,7 @@
     "Ben Saraf",
     "Drake Powell"
    ],
-   "captured_at": "2026-12-31T20:09+00:00",
+   "captured_at": "2026-12-31T21:27+00:00",
    "first_seen": {
     "time": "2026-12-31T07:16+00:00",
     "market_total": 224.5,
@@ -287,7 +287,7 @@
     "Julian Reese",
     "Walker Kessler"
    ],
-   "captured_at": "2026-12-31T20:09+00:00",
+   "captured_at": "2026-12-31T21:27+00:00",
    "first_seen": {
     "time": "2026-12-31T07:16+00:00",
     "market_total": 226.5,
@@ -328,7 +328,7 @@
     "Cason Wallace",
     "Tim Hardaway Jr."
    ],
-   "captured_at": "2026-12-31T20:09+00:00",
+   "captured_at": "2026-12-31T21:27+00:00",
    "first_seen": {
     "time": "2026-12-31T07:16+00:00",
     "market_total": 228.5,
@@ -345,30 +345,32 @@
   "401910234": {
    "away": "New York Knicks",
    "home": "Phoenix Suns",
-   "proj": 214.8,
+   "proj": 214.9,
    "proj_morning": 214.8,
-   "proj_report": 215.1,
-   "model_used": "v2 morning-of",
-   "market_total": 212.5,
-   "margin": -1.7,
-   "p_home": 0.45,
+   "proj_report": 214.9,
+   "model_used": "v2 + injury report",
+   "market_total": 211.5,
+   "margin": -0.2,
+   "p_home": 0.495,
    "margin_morning": -1.7,
    "p_home_morning": 0.45,
    "bpi_p_home": 0.407,
    "venue_main_totals": {
     "Kalshi": 212.5,
     "Polymarket US": 212.5,
-    "Novig": 212.5
+    "Novig": 211.5
    },
    "lean": "OVER",
-   "gap": 2.3,
+   "gap": 3.4,
    "absences": [
+    "Dillon Brooks",
+    "Mark Williams",
     "Jalen Brunson",
     "OG Anunoby",
     "Landry Shamet",
     "Miles McBride"
    ],
-   "captured_at": "2026-12-31T20:09+00:00",
+   "captured_at": "2026-12-31T21:27+00:00",
    "first_seen": {
     "time": "2026-12-31T07:16+00:00",
     "market_total": 213.5,
@@ -383,5 +385,5 @@
    }
   }
  },
- "updated": "2026-12-31T20:09+00:00"
+ "updated": "2026-12-31T21:27+00:00"
 }
