@@ -179,19 +179,19 @@
    "proj_morning": 224.8,
    "proj_report": 228.3,
    "model_used": "v2 + injury report",
-   "market_total": 230.5,
+   "market_total": 229.5,
    "margin": 1.1,
    "p_home": 0.534,
    "margin_morning": 2.8,
    "p_home_morning": 0.583,
-   "bpi_p_home": 0.645,
+   "bpi_p_home": 0.647,
    "venue_main_totals": {
-    "Kalshi": 231.5,
-    "Polymarket US": 230.5,
-    "Novig": 230.5
+    "Kalshi": 229.5,
+    "Polymarket US": 229.5,
+    "Novig": 229.5
    },
    "lean": "UNDER",
-   "gap": -2.2,
+   "gap": -1.2,
    "absences": [
     "Anthony Edwards",
     "Jonathan Kuminga",
@@ -204,7 +204,7 @@
     "Trevon Brazile",
     "Spencer Jones"
    ],
-   "captured_at": "2026-12-31T07:16+00:00",
+   "captured_at": "2026-12-31T20:09+00:00",
    "first_seen": {
     "time": "2026-12-31T07:16+00:00",
     "market_total": 230.5,
@@ -221,32 +221,31 @@
   "401910231": {
    "away": "Brooklyn Nets",
    "home": "Sacramento Kings",
-   "proj": 226.4,
+   "proj": 224.3,
    "proj_morning": 226.7,
-   "proj_report": 226.4,
+   "proj_report": 224.3,
    "model_used": "v2 + injury report",
    "market_total": 224.5,
-   "margin": -4.2,
-   "p_home": 0.377,
+   "margin": -4.5,
+   "p_home": 0.367,
    "margin_morning": -4.4,
-   "p_home_morning": 0.371,
-   "bpi_p_home": 0.358,
+   "p_home_morning": 0.372,
+   "bpi_p_home": 0.361,
    "venue_main_totals": {
     "Kalshi": 224.5,
     "Polymarket US": 224.5,
     "Novig": 224.5
    },
-   "lean": "OVER",
-   "gap": 1.9,
+   "lean": "UNDER",
+   "gap": -0.2,
    "absences": [
     "De'Andre Hunter",
-    "Keegan Murray",
     "Leaky Black",
     "Nolan Traore",
     "Ben Saraf",
     "Drake Powell"
    ],
-   "captured_at": "2026-12-31T07:16+00:00",
+   "captured_at": "2026-12-31T20:09+00:00",
    "first_seen": {
     "time": "2026-12-31T07:16+00:00",
     "market_total": 224.5,
@@ -263,25 +262,32 @@
   "401910232": {
    "away": "Los Angeles Lakers",
    "home": "New Orleans Pelicans",
-   "proj": 226.9,
-   "proj_morning": 226.9,
-   "proj_report": 227.5,
-   "model_used": "v2 morning-of",
-   "market_total": 226.5,
-   "margin": -10.3,
-   "p_home": 0.22,
-   "margin_morning": -10.3,
-   "p_home_morning": 0.22,
-   "bpi_p_home": 0.175,
+   "proj": 227.9,
+   "proj_morning": 226.2,
+   "proj_report": 227.9,
+   "model_used": "v2 + injury report",
+   "market_total": 225.5,
+   "margin": -13.1,
+   "p_home": 0.162,
+   "margin_morning": -11.4,
+   "p_home_morning": 0.196,
+   "bpi_p_home": 0.11,
    "venue_main_totals": {
     "Kalshi": 226.5,
-    "Novig": 226.5,
-    "Polymarket US": 226.5
+    "Novig": 225.5,
+    "Polymarket US": 225.5
    },
    "lean": "OVER",
-   "gap": 0.4,
-   "absences": [],
-   "captured_at": "2026-12-31T07:16+00:00",
+   "gap": 2.4,
+   "absences": [
+    "Zion Williamson",
+    "Michael Porter Jr.",
+    "Saddiq Bey",
+    "Herbert Jones",
+    "Julian Reese",
+    "Walker Kessler"
+   ],
+   "captured_at": "2026-12-31T20:09+00:00",
    "first_seen": {
     "time": "2026-12-31T07:16+00:00",
     "market_total": 226.5,
@@ -302,26 +308,27 @@
    "proj_morning": 227.8,
    "proj_report": 228.5,
    "model_used": "v2 + injury report",
-   "market_total": 228.5,
-   "margin": 3.9,
-   "p_home": 0.616,
+   "market_total": 225.5,
+   "margin": 3.8,
+   "p_home": 0.614,
    "margin_morning": 4.0,
    "p_home_morning": 0.617,
-   "bpi_p_home": 0.656,
+   "bpi_p_home": 0.655,
    "venue_main_totals": {
-    "Kalshi": 228.5,
-    "Polymarket US": 228.5,
-    "Novig": 228.5
+    "Kalshi": 226.5,
+    "Polymarket US": 225.5,
+    "Novig": 225.5
    },
-   "lean": "PASS",
-   "gap": 0.0,
+   "lean": "OVER",
+   "gap": 3.0,
    "absences": [
     "Chet Holmgren",
     "Ajay Mitchell",
     "Jalen Williams",
-    "Cason Wallace"
+    "Cason Wallace",
+    "Tim Hardaway Jr."
    ],
-   "captured_at": "2026-12-31T07:16+00:00",
+   "captured_at": "2026-12-31T20:09+00:00",
    "first_seen": {
     "time": "2026-12-31T07:16+00:00",
     "market_total": 228.5,
@@ -338,25 +345,30 @@
   "401910234": {
    "away": "New York Knicks",
    "home": "Phoenix Suns",
-   "proj": 214.4,
-   "proj_morning": 214.4,
-   "proj_report": 214.7,
+   "proj": 214.8,
+   "proj_morning": 214.8,
+   "proj_report": 215.1,
    "model_used": "v2 morning-of",
-   "market_total": 213.5,
-   "margin": -1.3,
-   "p_home": 0.46,
-   "margin_morning": -1.3,
-   "p_home_morning": 0.46,
-   "bpi_p_home": 0.398,
+   "market_total": 212.5,
+   "margin": -1.7,
+   "p_home": 0.45,
+   "margin_morning": -1.7,
+   "p_home_morning": 0.45,
+   "bpi_p_home": 0.407,
    "venue_main_totals": {
-    "Kalshi": 214.5,
-    "Polymarket US": 214.5,
-    "Novig": 213.5
+    "Kalshi": 212.5,
+    "Polymarket US": 212.5,
+    "Novig": 212.5
    },
    "lean": "OVER",
-   "gap": 0.9,
-   "absences": [],
-   "captured_at": "2026-12-31T07:16+00:00",
+   "gap": 2.3,
+   "absences": [
+    "Jalen Brunson",
+    "OG Anunoby",
+    "Landry Shamet",
+    "Miles McBride"
+   ],
+   "captured_at": "2026-12-31T20:09+00:00",
    "first_seen": {
     "time": "2026-12-31T07:16+00:00",
     "market_total": 213.5,
@@ -371,5 +383,5 @@
    }
   }
  },
- "updated": "2026-12-31T07:16+00:00"
+ "updated": "2026-12-31T20:09+00:00"
 }
