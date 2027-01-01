@@ -46,3 +46,5 @@ placed_at,rule,game_id,home_id,side,ask,contracts,fee,p_model,p_kalshi,p_est,edg
 2027-01-01T07:42+00:00,R2_model,401910245,,away,0.33,28,0.44,0.427,0.325,0.4015,0.0558,1798936200,Dallas Mavericks @ Atlanta Hawks
 2027-01-01T20:29+00:00,R2_model,401910237,,away,0.23,41,0.51,0.276,0.225,0.2632,0.0208,1798849800,LA Clippers @ Toronto Raptors
 2027-01-01T20:29+00:00,R2_model,401910246,,home,0.29,32,0.47,0.364,0.295,0.3468,0.0421,1798938000,Los Angeles Lakers @ Chicago Bulls
+2027-01-01T21:50+00:00,R2_model,401910248,,away,0.3,31,0.46,0.425,0.295,0.3925,0.0777,1798939800,Brooklyn Nets @ Golden State Warriors
+2027-01-01T21:50+00:00,R2_model,401910250,,home,0.36,26,0.42,0.421,0.36,0.4057,0.0296,1798945200,Boston Celtics @ Portland Trail Blazers

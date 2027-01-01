@@ -4,13 +4,13 @@
   "401910235": {
    "away": "San Antonio Spurs",
    "home": "Washington Wizards",
-   "proj": 218.4,
+   "proj": 217.3,
    "proj_morning": 221.7,
-   "proj_report": 218.4,
+   "proj_report": 217.3,
    "model_used": "v2 + injury report",
    "market_total": 216.5,
-   "margin": -11.0,
-   "p_home": 0.203,
+   "margin": -10.7,
+   "p_home": 0.21,
    "margin_morning": -11.8,
    "p_home_morning": 0.188,
    "bpi_p_home": 0.125,
@@ -20,11 +20,10 @@
     "Novig": 216.5
    },
    "lean": "OVER",
-   "gap": 1.9,
+   "gap": 0.8,
    "absences": [
     "Kyshawn George",
     "Moses Moody",
-    "Alex Sarr",
     "Jamir Watkins",
     "Draymond Green",
     "Will Riley",
@@ -36,7 +35,7 @@
     "De'Aaron Fox",
     "Keldon Johnson"
    ],
-   "captured_at": "2027-01-01T20:23+00:00",
+   "captured_at": "2027-01-01T21:44+00:00",
    "first_seen": {
     "time": "2027-01-01T07:36+00:00",
     "market_total": 218.5,
@@ -79,7 +78,7 @@
     "Franz Wagner",
     "Goga Bitadze"
    ],
-   "captured_at": "2027-01-01T20:23+00:00",
+   "captured_at": "2027-01-01T21:44+00:00",
    "first_seen": {
     "time": "2027-01-01T07:36+00:00",
     "market_total": 210.5,
@@ -124,7 +123,7 @@
     "Jordan Miller",
     "Baba Miller"
    ],
-   "captured_at": "2027-01-01T20:23+00:00",
+   "captured_at": "2027-01-01T21:44+00:00",
    "first_seen": {
     "time": "2027-01-01T07:36+00:00",
     "market_total": 217.5,
@@ -167,7 +166,7 @@
     "VJ Edgecombe",
     "Kentavious Caldwell-Pope"
    ],
-   "captured_at": "2027-01-01T20:23+00:00",
+   "captured_at": "2027-01-01T21:44+00:00",
    "first_seen": {
     "time": "2027-01-01T07:36+00:00",
     "market_total": 227.5,
@@ -211,7 +210,7 @@
     "Caleb Martin",
     "Dereck Lively II"
    ],
-   "captured_at": "2027-01-01T20:23+00:00",
+   "captured_at": "2027-01-01T21:44+00:00",
    "first_seen": {
     "time": "2027-01-01T07:36+00:00",
     "market_total": 221.5,
@@ -232,7 +231,7 @@
    "proj_morning": 232.2,
    "proj_report": 234.5,
    "model_used": "v2 + injury report",
-   "market_total": 224.5,
+   "market_total": 223.5,
    "margin": -8.4,
    "p_home": 0.262,
    "margin_morning": -10.9,
@@ -240,11 +239,11 @@
    "bpi_p_home": 0.206,
    "venue_main_totals": {
     "Kalshi": 224.5,
-    "Novig": 224.5,
-    "Polymarket US": 224.5
+    "Novig": 223.5,
+    "Polymarket US": 223.5
    },
    "lean": "OVER",
-   "gap": 10.0,
+   "gap": 11.0,
    "absences": [
     "Ace Bailey",
     "Darryn Peterson",
@@ -255,7 +254,7 @@
     "Mitchell Robinson",
     "Devin Carter"
    ],
-   "captured_at": "2027-01-01T20:23+00:00",
+   "captured_at": "2027-01-01T21:44+00:00",
    "first_seen": {
     "time": "2027-01-01T07:36+00:00",
     "market_total": 225.5,
@@ -270,5 +269,5 @@
    }
   }
  },
- "updated": "2027-01-01T20:23+00:00"
+ "updated": "2027-01-01T21:44+00:00"
 }
