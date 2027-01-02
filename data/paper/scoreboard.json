@@ -1,19 +1,19 @@
 {
- "updated": "2027-01-02T03:02+00:00",
- "bets_logged": 49,
+ "updated": "2027-01-02T07:09+00:00",
+ "bets_logged": 54,
  "rules": {
   "R1_plan": "25% model",
   "R2_model": "75% model"
  },
  "by_rule": {
   "R2_model": {
-   "settled": 42,
-   "win_rate": 0.333,
-   "avg_price": 0.39,
-   "staked": 410.93,
-   "pnl": -85.93,
-   "roi": -0.2091,
-   "avg_expected_edge_c": 4.53,
+   "settled": 43,
+   "win_rate": 0.326,
+   "avg_price": 0.386,
+   "staked": 420.87,
+   "pnl": -95.87,
+   "roi": -0.2278,
+   "avg_expected_edge_c": 4.47,
    "bets_with_close": 43,
    "closing_value_c": -2.31,
    "closing_value_ci_c": [
